@@ -72,6 +72,18 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.85);backdrop-f
 .yt h3{font-size:24px}
 .yt p{color:var(--muted);font-size:15px}
 
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:36px}
+.video{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.video .frame{position:relative;aspect-ratio:16/9;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .info{padding:20px 22px 24px}
+.video h3{font-size:21px;margin-top:6px}
+.video p.meta{color:var(--muted);font-size:15px;margin-top:4px}
+.played{margin-top:56px}
+.played h3{font-size:24px;margin-bottom:14px}
+.played ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.played li{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--soft);font-size:15px}
+
 /* agenda */
 .events{margin-top:28px;border-top:1px solid var(--line)}
 .event{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
@@ -90,7 +102,10 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.85);backdrop-f
 .genre span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 
 /* galeria */
-.soon{margin-top:28px;padding:48px 24px;border:1px dashed #3A342C;border-radius:20px;text-align:center;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.gallery img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.gallery figcaption{padding:14px 18px;color:var(--muted);font-size:14px}
 
 /* contato */
 .contact{display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between}
@@ -148,7 +163,25 @@ footer img{height:26px;width:auto}
 <section id="sets">
   <div class="wrap pad">
     <h2 class="h2">Sets</h2>
-    <p class="lead">Todos os sets ficam no canal do YouTube. Inscreva-se para ver os novos primeiro.</p>
+    <p class="lead">Dê o play aqui mesmo. Os sets novos saem primeiro no canal do YouTube.</p>
+    <div class="videos">
+      <article class="video">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/2fLveyACVVw" title="DJ SolG — Sunset Sino da Paz" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="info">
+          <p class="eyebrow">Afro · Deep · Vocal House</p>
+          <h3>Sunset Sino da Paz</h3>
+          <p class="meta">06/09 · Frei Rogério, SC</p>
+        </div>
+      </article>
+      <article class="video">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/V6kiNZtof1I" title="DJ SolG — Set de funk no Zirig" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="info">
+          <p class="eyebrow">Funk</p>
+          <h3>Set de funk no Zirig</h3>
+          <p class="meta">Ao vivo no Zirig</p>
+        </div>
+      </article>
+    </div>
     <div class="yt">
       <div class="yt-left">
         <div class="yt-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg></div>
@@ -175,6 +208,13 @@ footer img{height:26px;width:auto}
       </div>
       <p class="empty">Novas datas em breve. Siga o <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a> para saber primeiro.</p>
     </div>
+    <div class="played">
+      <h3>Onde já toquei</h3>
+      <ul>
+        <li>Sunset Sino da Paz · Frei Rogério, SC</li>
+        <li>Zirig</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -196,7 +236,12 @@ footer img{height:26px;width:auto}
 <section id="galeria" class="alt">
   <div class="wrap pad">
     <h2 class="h2">Galeria</h2>
-    <div class="soon">Fotos chegando em breve. Enquanto isso, acompanhe no Instagram <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a>.</div>
+    <div class="gallery">
+      <figure><img src="assets/cover-sunset-sino-da-paz.jpg" alt="Cartaz do Sunset Sino da Paz: DJ SolG tocando ao pôr do sol no Sino da Paz, em Frei Rogério" loading="lazy" width="1000" height="1000"><figcaption>Sunset Sino da Paz · Frei Rogério, SC</figcaption></figure>
+      <figure><img src="assets/cover-plays-for-ziri.jpg" alt="Capa Tech House All Night do DJ SolG" loading="lazy" width="311" height="310"><figcaption>Tech House All Night · Plays for Ziri</figcaption></figure>
+      <figure><img src="assets/adesivo-solg.webp" alt="Adesivo neon do DJ SolG com cabine de DJ e cidade ao fundo" loading="lazy" width="900" height="900"><figcaption>Adesivo DJ SolG</figcaption></figure>
+    </div>
+    <p style="margin-top:18px;color:var(--muted)">Mais fotos no Instagram <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a>.</p>
   </div>
 </section>
 
