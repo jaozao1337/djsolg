@@ -173,6 +173,21 @@
     });
   }
 
+  // Contador de visitas (GoatCounter): total do site no rodapé
+  var vis = document.querySelector('[data-visits]');
+  if (vis && window.fetch) {
+    fetch('https://djsolg.goatcounter.com/counter/TOTAL.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        if (!d || !d.count) return;
+        var n = String(d.count).replace(/[,\s\u202f]/g, '');
+        var num = parseInt(n, 10);
+        vis.querySelector('b').textContent = isNaN(num) ? d.count : num.toLocaleString(EN ? 'en-US' : 'pt-BR');
+        vis.hidden = false;
+      })
+      .catch(function () { /* contador público desligado ou sem conexão: fica escondido */ });
+  }
+
   // Press kit: botão de salvar em PDF
   document.querySelectorAll('[data-print]').forEach(function (b) {
     b.addEventListener('click', function () { window.print(); });

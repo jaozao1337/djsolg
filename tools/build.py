@@ -168,7 +168,7 @@ T = {
         "booking": "Booking", "booking_lead": "Festas, clubes, eventos privados e aniversários.",
         "bring": "O que eu levo", "need": "O que preciso do local", "epk_btn": "Ver o press kit",
         "follow": "Siga o SolG", "listen_solg": "Ouvir o SolG", "now": "Tocando agora:", "close": "Fechar",
-        "footer_epk": "Press kit", "back": "← Voltar para o site", "watch_set": "Assista ao set",
+        "footer_epk": "Press kit", "visits": "visitas", "back": "← Voltar para o site", "watch_set": "Assista ao set",
         "set_pl": "Playlist do set", "set_pl_lead": "As músicas que fazem parte deste set, no Tidal.",
         "set_photos": "Fotos", "set_cta": "Quer esse clima na sua festa?", "set_cta_btn": "Pedir orçamento",
         "other_sets": "Outros sets", "tracklist": "Tracklist", "tl_lead": "As 23 faixas do set, em 4 fases. Clique no horário para pular para essa parte do vídeo.", "tl_play": "Ouvir a partir de",
@@ -214,7 +214,7 @@ T = {
         "booking": "Booking", "booking_lead": "Parties, clubs, private events and birthdays.",
         "bring": "What I bring", "need": "What I need from the venue", "epk_btn": "View the press kit",
         "follow": "Follow SolG", "listen_solg": "Listen to SolG", "now": "Now playing:", "close": "Close",
-        "footer_epk": "Press kit", "back": "← Back to the site", "watch_set": "Watch the set",
+        "footer_epk": "Press kit", "visits": "visits", "back": "← Back to the site", "watch_set": "Watch the set",
         "set_pl": "Set playlist", "set_pl_lead": "The tracks behind this set, on TIDAL.",
         "set_photos": "Photos", "set_cta": "Want this vibe at your party?", "set_cta_btn": "Get a quote",
         "other_sets": "Other sets", "tracklist": "Tracklist", "tl_lead": "All 23 tracks of the set, in 4 phases. Click a timestamp to jump to that part of the video.", "tl_play": "Play from",
@@ -296,7 +296,7 @@ def footer(lang, r, home):
     return f"""<footer>
   <div class="wrap">
     <p><img src="{r}assets/solg-mark.png" alt=""><span>© <span id="ano">2026</span> DJ SolG · João Pedro Solagna</span></p>
-    <p><a href="{epk}">{t['footer_epk']}</a> · Tech &amp; Afro House</p>
+    <p><span class="visits" data-visits hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b></b> {t['visits']}</span><a href="{epk}">{t['footer_epk']}</a> · Tech &amp; Afro House</p>
   </div>
 </footer>
 <script src="{r}assets/site.js"></script>
