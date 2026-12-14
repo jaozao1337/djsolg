@@ -87,11 +87,16 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.85);backdrop-f
 .pl-group{margin-top:44px}
 .pl-group h3{font-size:24px}
 .pl-sub{color:var(--muted);font-size:15px;margin-top:4px}
-.pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:18px}
-.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin-top:18px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column}
+.pl-top{display:flex;gap:16px;align-items:flex-start}
+.pl-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pl-cover{width:112px;height:112px;flex:none;border-radius:12px;object-fit:cover}
+.pl-cover-empty{display:grid;place-items:center;background:#241F19;border:1px solid var(--line)}
+.pl-cover-empty img{width:64px;height:auto;opacity:.85}
 .pl-name{font-family:Syne,sans-serif;font-weight:700;font-size:19px;line-height:1.2}
 .pl-meta{color:var(--muted);font-size:14px}
-.pl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:10px}
+.pl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:8px}
 .pl-actions .btn{min-height:44px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;border:0;cursor:pointer}
 .pl-link{font-size:15px;font-weight:600}
 .pl-embed iframe{display:block;width:100%;height:360px;border:0;border-radius:12px;margin-top:12px;background:#000}
@@ -141,6 +146,8 @@ footer img{height:26px;width:auto}
   .links{gap:6px 16px;font-size:14px}
   .genres{grid-template-columns:1fr}
   .yt{padding:24px}
+  .pl-grid{grid-template-columns:1fr}
+  .pl-cover{width:88px;height:88px}
 }
 </style>
 </head>
@@ -218,15 +225,25 @@ footer img{height:26px;width:auto}
       <p class="pl-sub">As músicas dos sets que estão nos vídeos acima.</p>
       <div class="pl-grid">
         <article class="pl" data-playlist="aa42687d-ead1-4111-9637-1cce16ba91ca">
-          <p class="pl-name">Sunset · Sino da Paz 06/09</p>
-          <p class="pl-meta">24 faixas · Afro, deep e vocal house do pôr do sol em Frei Rogério</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/aa42687d-ead1-4111-9637-1cce16ba91ca" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/sunset-sino-da-paz.jpg" alt="Capa da playlist Sunset · Sino da Paz 06/09" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">Sunset · Sino da Paz 06/09</p>
+              <p class="pl-meta">24 faixas · Afro, deep e vocal house do pôr do sol em Frei Rogério</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/aa42687d-ead1-4111-9637-1cce16ba91ca" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="11f5bb70-4451-4455-88c1-c7ed7c9eaf8f">
-          <p class="pl-name">Plays for Zirig</p>
-          <p class="pl-meta">57 faixas · A seleção da festa no Zirig</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/11f5bb70-4451-4455-88c1-c7ed7c9eaf8f" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/plays-for-zirig.jpg" alt="Capa da playlist Plays for Zirig" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">Plays for Zirig</p>
+              <p class="pl-meta">57 faixas · A seleção da festa no Zirig</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/11f5bb70-4451-4455-88c1-c7ed7c9eaf8f" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
       </div>
@@ -236,21 +253,36 @@ footer img{height:26px;width:auto}
       <p class="pl-sub">Para ouvir no fim de tarde e esquentar a pista.</p>
       <div class="pl-grid">
         <article class="pl" data-playlist="40ef51d9-738f-4762-9b88-174f4165d5cf">
-          <p class="pl-name">Afro House Sunset</p>
-          <p class="pl-meta">135 faixas · Afro house para o pôr do sol</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/40ef51d9-738f-4762-9b88-174f4165d5cf" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/afro-house-sunset.jpg" alt="Capa da playlist Afro House Sunset" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">Afro House Sunset</p>
+              <p class="pl-meta">135 faixas · Afro house para o pôr do sol</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/40ef51d9-738f-4762-9b88-174f4165d5cf" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="1cbac26a-aa42-4b1a-8296-46b80beb45a5">
-          <p class="pl-name">Ma Sunset Season</p>
-          <p class="pl-meta">159 faixas · A temporada de sunsets</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/1cbac26a-aa42-4b1a-8296-46b80beb45a5" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/ma-sunset-season.jpg" alt="Capa da playlist Ma Sunset Season" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">Ma Sunset Season</p>
+              <p class="pl-meta">159 faixas · A temporada de sunsets</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/1cbac26a-aa42-4b1a-8296-46b80beb45a5" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="752e7354-6483-4d46-bd71-49cdd79f5a57">
-          <p class="pl-name">ELETROALL</p>
-          <p class="pl-meta">394 faixas · Eletrônica de todos os estilos</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/752e7354-6483-4d46-bd71-49cdd79f5a57" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/eletroall.jpg" alt="Capa da playlist ELETROALL" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">ELETROALL</p>
+              <p class="pl-meta">394 faixas · Eletrônica de todos os estilos</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/752e7354-6483-4d46-bd71-49cdd79f5a57" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
       </div>
@@ -260,33 +292,58 @@ footer img{height:26px;width:auto}
       <p class="pl-sub">Mega funk, techno funk e os hits.</p>
       <div class="pl-grid">
         <article class="pl" data-playlist="d8c4ec76-af31-4b2b-ae87-27aabc2e5730">
-          <p class="pl-name">MegaFunk Ziri 2026</p>
-          <p class="pl-meta">51 faixas · Os mega funks atualizados do ano</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/d8c4ec76-af31-4b2b-ae87-27aabc2e5730" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <div class="pl-cover pl-cover-empty" aria-hidden="true"><img src="assets/solg-mark.png" alt=""></div>
+            <div class="pl-body">
+              <p class="pl-name">MegaFunk Ziri 2026</p>
+              <p class="pl-meta">51 faixas · Os mega funks atualizados do ano</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/d8c4ec76-af31-4b2b-ae87-27aabc2e5730" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="524c504f-32d4-4731-9283-2b8c0552b716">
-          <p class="pl-name">Techno Funk</p>
-          <p class="pl-meta">73 faixas · Funk com pegada techno</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/524c504f-32d4-4731-9283-2b8c0552b716" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <img class="pl-cover" src="assets/playlists/techno-funk.jpg" alt="Capa da playlist Techno Funk" loading="lazy" width="112" height="112">
+            <div class="pl-body">
+              <p class="pl-name">Techno Funk</p>
+              <p class="pl-meta">73 faixas · Funk com pegada techno</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/524c504f-32d4-4731-9283-2b8c0552b716" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="7febcddd-f694-41b9-b138-3c3ead0d725c">
-          <p class="pl-name">Funk Hits</p>
-          <p class="pl-meta">61 faixas · Os funks que todo mundo canta</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/7febcddd-f694-41b9-b138-3c3ead0d725c" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <div class="pl-cover pl-cover-empty" aria-hidden="true"><img src="assets/solg-mark.png" alt=""></div>
+            <div class="pl-body">
+              <p class="pl-name">Funk Hits</p>
+              <p class="pl-meta">61 faixas · Os funks que todo mundo canta</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/7febcddd-f694-41b9-b138-3c3ead0d725c" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="3d05ce19-5029-4ba5-89e7-6f37420f19c3">
-          <p class="pl-name">Mega Funk Ziri Full</p>
-          <p class="pl-meta">323 faixas · A coleção completa de mega funk</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/3d05ce19-5029-4ba5-89e7-6f37420f19c3" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <div class="pl-cover pl-cover-empty" aria-hidden="true"><img src="assets/solg-mark.png" alt=""></div>
+            <div class="pl-body">
+              <p class="pl-name">Mega Funk Ziri Full</p>
+              <p class="pl-meta">323 faixas · A coleção completa de mega funk</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/3d05ce19-5029-4ba5-89e7-6f37420f19c3" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
         <article class="pl" data-playlist="dfc05be4-8d40-4f48-a00e-921e539c6a8e">
-          <p class="pl-name">Us Mega Né Guri</p>
-          <p class="pl-meta">64 faixas · Edição YouTube dos mega funks</p>
-          <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/dfc05be4-8d40-4f48-a00e-921e539c6a8e" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+          <div class="pl-top">
+            <div class="pl-cover pl-cover-empty" aria-hidden="true"><img src="assets/solg-mark.png" alt=""></div>
+            <div class="pl-body">
+              <p class="pl-name">Us Mega Né Guri</p>
+              <p class="pl-meta">64 faixas · Edição YouTube dos mega funks</p>
+              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">Ouvir aqui</button><a class="pl-link" href="https://tidal.com/playlist/dfc05be4-8d40-4f48-a00e-921e539c6a8e" target="_blank" rel="noopener">Abrir no Tidal ↗</a></div>
+            </div>
+          </div>
           <div class="pl-embed"></div>
         </article>
       </div>
