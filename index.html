@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DJ SolG — Tech &amp; Afro House</title>
-<meta name="description" content="DJ SolG (João Pedro Solagna) — Tech House e Afro House. Sets, agenda e contato para booking.">
+<meta name="description" content="DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.">
 <meta property="og:title" content="DJ SolG — Tech &amp; Afro House">
-<meta property="og:description" content="Sets, próximas datas e booking do DJ SolG.">
-<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:description" content="DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.">
+<meta property="og:image" content="https://jaozao1337.github.io/djsolg/assets/og-image.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -15,154 +15,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0A0A0A; --bg-2:#131210; --card:#1A1815; --line:#2A2621;
-  --text:#F3EEE6; --muted:#B9AE9F; --soft:#D8D0C4; --accent:#F0B45A; --accent-ink:#1A140C;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-a:hover{color:#FFD08A}
-img{max-width:100%;display:block}
-h1,h2,h3{font-family:Syne,sans-serif;margin:0;line-height:1.1}
-p{margin:0}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-section{border-top:1px solid var(--line)}
-.alt{background:var(--bg-2)}
-.pad{padding-top:88px;padding-bottom:88px}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
-.h2{font-size:clamp(36px,5vw,48px);margin-bottom:12px}
-.lead{color:var(--muted);max-width:560px}
-
-/* header */
-header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1200px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:12px;font-family:Syne,sans-serif;font-weight:800;font-size:20px;letter-spacing:.06em;color:var(--text)}
-.brand img{height:36px;width:auto}
-.links{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;font-size:15px;font-weight:500}
-.links a{color:var(--soft)}
-.links a:hover{color:var(--text)}
-.pill{padding:9px 18px;border:1px solid var(--accent);border-radius:999px;color:var(--accent)!important}
-
-/* buttons */
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;transition:transform .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:var(--accent-ink)}
-.btn-primary:hover{color:var(--accent-ink);background:#FFC46E}
-.btn-ghost{border:1px solid #4A4238;color:var(--text)}
-.btn-ghost:hover{color:var(--text);border-color:var(--soft)}
-.btn svg{width:18px;height:18px;flex:none}
-
-/* hero */
-.hero{border-top:0;padding:72px 0 96px;text-align:center}
-.hero .wrap{display:flex;flex-direction:column;align-items:center;gap:28px}
-.hero h1 img{width:min(460px,86vw);height:auto;margin:0 auto}
-.next{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;padding:12px 20px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:15px;color:var(--soft)}
-.next b{color:var(--accent);font-family:Syne,sans-serif;font-size:17px}
-.hero .btns{justify-content:center}
-
-/* youtube */
-.yt{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;margin-top:36px;padding:32px;border:1px solid var(--line);border-radius:24px;background:var(--card)}
-.yt-left{display:flex;align-items:center;gap:20px;min-width:0}
-.yt-icon{width:64px;height:64px;border-radius:18px;background:#2A2017;display:grid;place-items:center;flex:none;color:var(--accent)}
-.yt-icon svg{width:30px;height:30px}
-.yt h3{font-size:24px}
-.yt p{color:var(--muted);font-size:15px}
-
-.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:36px}
-.video{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.video .frame{position:relative;aspect-ratio:16/9;background:#000}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video .info{padding:20px 22px 24px}
-.video h3{font-size:21px;margin-top:6px}
-.video p.meta{color:var(--muted);font-size:15px;margin-top:4px}
-.played{margin-top:56px}
-.played h3{font-size:24px;margin-bottom:14px}
-.played ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.played li{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--soft);font-size:15px}
-
-.pl-group{margin-top:44px}
-.pl-group h3{font-size:24px}
-.pl-sub{color:var(--muted);font-size:15px;margin-top:4px}
-.pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin-top:18px}
-.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column}
-.pl-top{display:flex;gap:16px;align-items:flex-start}
-.pl-body{display:flex;flex-direction:column;gap:4px;min-width:0}
-.pl-cover{width:112px;height:112px;flex:none;border-radius:12px;object-fit:cover}
-.pl-cover-empty{display:grid;place-items:center;background:#241F19;border:1px solid var(--line)}
-.pl-cover-empty img{width:64px;height:auto;opacity:.85}
-.pl-name{font-family:Syne,sans-serif;font-weight:700;font-size:19px;line-height:1.2}
-.pl-meta{color:var(--muted);font-size:14px}
-.pl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:8px}
-.pl-actions .btn{min-height:44px;padding:0 20px;font:inherit;font-weight:600;font-size:15px;border:0;cursor:pointer}
-.pl-link{font-size:15px;font-weight:600}
-.pl-embed iframe{display:block;width:100%;height:360px;border:0;border-radius:12px;margin-top:12px;background:#000}
-.pl.open{grid-column:1/-1}
-
-/* agenda */
-.events{margin-top:28px;border-top:1px solid var(--line)}
-.event{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
-.event .date{font-family:Syne,sans-serif;font-weight:800;font-size:28px;color:var(--accent);min-width:110px}
-.event .name{font-weight:600;font-size:19px}
-.event .place{color:var(--muted);font-size:15px}
-.empty{padding:24px 0;color:var(--muted);display:none}
-
-/* sobre */
-.about{display:flex;flex-wrap:wrap;gap:48px}
-.about > *{flex:1 1 380px;min-width:0}
-.about .bio{color:var(--soft);font-size:19px;line-height:1.7;margin-top:8px}
-.genres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
-.genre{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.genre b{font-family:Syne,sans-serif;font-size:18px}
-.genre span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
-
-/* galeria */
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
-.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.gallery img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
-.gallery figcaption{padding:14px 18px;color:var(--muted);font-size:14px}
-
-/* contato */
-.contact{display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between}
-.contact > *{flex:1 1 340px}
-.mail{display:inline-block;margin-top:18px;font-size:clamp(20px,3vw,26px);font-weight:600;word-break:break-all}
-.socials{display:flex;flex-direction:column;gap:12px}
-.social{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:0 22px;border:1px solid var(--line);border-radius:14px;color:var(--text);background:var(--card)}
-.social:hover{color:var(--text);border-color:#4A4238}
-.social span{display:flex;align-items:center;gap:14px}
-.social small{color:var(--muted);font-size:14px}
-.social svg{width:20px;height:20px;color:var(--accent);flex:none}
-
-footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:28px 24px;color:#9C9184;font-size:14px}
-footer .wrap > p{display:flex;align-items:center;gap:12px}
-footer img{height:26px;width:auto}
-
-@media (max-width:560px){
-  .pad{padding-top:64px;padding-bottom:64px}
-  .links{gap:6px 16px;font-size:14px}
-  .genres{grid-template-columns:1fr}
-  .yt{padding:24px}
-  .pl-grid{grid-template-columns:1fr}
-  .pl-cover{width:88px;height:88px}
-}
-</style>
+<link rel="stylesheet" href="assets/style.css">
+<script data-goatcounter="https://djsolg.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
-
 <header>
   <nav class="nav" aria-label="Principal">
-    <a class="brand" href="#inicio" aria-label="DJ SolG, início"><img src="assets/solg-mark.png" alt="">DJ SOLG</a>
+    <a class="brand" href="#inicio" aria-label="DJ SolG"><img src="assets/solg-mark.png" alt="">DJ SOLG</a>
     <div class="links">
       <a href="#sets">Sets</a>
       <a href="#playlists">Playlists</a>
       <a href="#agenda">Agenda</a>
       <a href="#sobre">Sobre</a>
       <a href="#galeria">Galeria</a>
-      <a class="pill" href="#contato">Contratar</a>
+      <a class="pill" href="#orcamento">Contratar</a>
+      <a class="lang" href="en/" hreflang="en" lang="en" aria-label="English">EN</a>
     </div>
   </nav>
 </header>
@@ -174,9 +41,8 @@ footer img{height:26px;width:auto}
     <h1><img src="assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
     <a class="next" href="#agenda" data-event-teaser><span>Próxima data</span><b>19/12</b><span>Setzada · Frei Rogério</span></a>
     <div class="btns">
-      <a class="btn btn-primary" href="https://www.youtube.com/@DJjSolG" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Assistir aos sets</a>
-      <a class="btn btn-ghost" href="#contato">Booking</a>
+      <a class="btn btn-primary" href="#sets"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Assistir aos sets</a>
+      <a class="btn btn-ghost" href="#orcamento">Pedir orçamento</a>
     </div>
   </div>
 </section>
@@ -192,6 +58,7 @@ footer img{height:26px;width:auto}
           <p class="eyebrow">Afro · Deep · Vocal House</p>
           <h3>Sunset Sino da Paz</h3>
           <p class="meta">06/09 · Frei Rogério, SC</p>
+          <a class="more" href="sets/sunset-sino-da-paz.html">Ver a página do set →</a>
         </div>
       </article>
       <article class="video">
@@ -200,16 +67,14 @@ footer img{height:26px;width:auto}
           <p class="eyebrow">Funk</p>
           <h3>Set de funk no Zirig</h3>
           <p class="meta">Ao vivo no Zirig</p>
+          <a class="more" href="sets/funk-zirig.html">Ver a página do set →</a>
         </div>
       </article>
     </div>
     <div class="yt">
       <div class="yt-left">
         <div class="yt-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg></div>
-        <div>
-          <h3>DJ SolG no YouTube</h3>
-          <p>youtube.com/@DJjSolG</p>
-        </div>
+        <div><h3>DJ SolG no YouTube</h3><p>youtube.com/@DJjSolG</p></div>
       </div>
       <a class="btn btn-primary" href="https://www.youtube.com/@DJjSolG" target="_blank" rel="noopener">Abrir o canal</a>
     </div>
@@ -357,10 +222,7 @@ footer img{height:26px;width:auto}
     <div class="events">
       <div class="event" data-date="2026-12-19">
         <p class="date">19/12</p>
-        <div>
-          <p class="name">Setzada</p>
-          <p class="place">Frei Rogério · SC</p>
-        </div>
+        <div><p class="name">Setzada</p><p class="place">Frei Rogério · SC</p></div>
       </div>
       <p class="empty">Novas datas em breve. Siga o <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a> para saber primeiro.</p>
     </div>
@@ -385,85 +247,103 @@ footer img{height:26px;width:auto}
       <div class="genre"><b>Afro House</b><span>118–124 BPM · percussão e groove</span></div>
       <div class="genre"><b>Organic House</b><span>110–120 BPM · pôr do sol</span></div>
       <div class="genre"><b>Melodic Techno</b><span>122–128 BPM · emoção e pico</span></div>
+      <div class="genre"><b>Techno Funk</b><span>~128 BPM · grave forte</span></div>
+      <div class="genre"><b>Mega Funk</b><span>130 BPM · pista pulando</span></div>
     </div>
   </div>
 </section>
 
-<section id="galeria">
+<section id="depoimentos">
+  <div class="wrap pad">
+    <h2 class="h2">Quem já ouviu</h2>
+    <div class="quotes">
+      <figure class="quote"><blockquote>“animal!! esse meu primo toca muito!”</blockquote><figcaption><b>Zirig</b> · primo</figcaption></figure>
+      <figure class="quote"><blockquote>“amo meu namorado!”</blockquote><figcaption><b>Camille</b> · namorada</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="alt">
   <div class="wrap pad">
     <h2 class="h2">Galeria</h2>
     <div class="gallery">
-      <figure><img src="assets/cover-sunset-sino-da-paz.jpg" alt="Cartaz do Sunset Sino da Paz: DJ SolG tocando ao pôr do sol no Sino da Paz, em Frei Rogério" loading="lazy" width="1000" height="1000"><figcaption>Sunset Sino da Paz · Frei Rogério, SC</figcaption></figure>
-      <figure><img src="assets/cover-plays-for-ziri.jpg" alt="Capa Tech House All Night do DJ SolG" loading="lazy" width="311" height="310"><figcaption>Tech House All Night · Plays for Ziri</figcaption></figure>
-      <figure><img src="assets/adesivo-solg.webp" alt="Adesivo neon do DJ SolG com cabine de DJ e cidade ao fundo" loading="lazy" width="900" height="900"><figcaption>Adesivo DJ SolG</figcaption></figure>
+      <figure><img src="assets/cover-sunset-sino-da-paz.jpg" alt="Cartaz do Sunset Sino da Paz" loading="lazy" width="900" height="900"><figcaption>Sunset Sino da Paz · Frei Rogério, SC</figcaption></figure>
+      <figure><img src="assets/cover-plays-for-ziri.jpg" alt="Capa Tech House All Night do DJ SolG" loading="lazy" width="900" height="900"><figcaption>Tech House All Night · Plays for Zirig</figcaption></figure>
+      <figure><img src="assets/adesivo-solg.webp" alt="Adesivo neon do DJ SolG" loading="lazy" width="900" height="900"><figcaption>Adesivo DJ SolG</figcaption></figure>
+    </div>
+    <h3 style="font-size:22px;margin-top:40px">Dos sets no YouTube</h3>
+    <div class="thumbs">
+      <a class="thumb" href="sets/sunset-sino-da-paz.html"><img src="https://i.ytimg.com/vi/2fLveyACVVw/hqdefault.jpg" alt="Sunset Sino da Paz" loading="lazy" width="480" height="360"><span>Sunset Sino da Paz</span></a>
+      <a class="thumb" href="sets/funk-zirig.html"><img src="https://i.ytimg.com/vi/V6kiNZtof1I/hqdefault.jpg" alt="Set de funk no Zirig" loading="lazy" width="480" height="360"><span>Set de funk no Zirig</span></a>
     </div>
     <p style="margin-top:18px;color:var(--muted)">Mais fotos no Instagram <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a>.</p>
   </div>
 </section>
 
-<section id="contato">
-  <div class="wrap pad contact">
-    <div>
-      <h2 class="h2">Booking</h2>
-      <p class="lead">Festas, clubes, eventos privados e aniversários. Mande uma mensagem com a data, o local e o estilo do evento.</p>
-      <a class="mail" href="mailto:djsolg@gmail.com">djsolg@gmail.com</a>
-      <div class="btns" style="margin-top:22px">
-        <a class="btn btn-primary" href="https://wa.me/5549988075176?text=Ol%C3%A1%20DJ%20SolG!%20Quero%20falar%20sobre%20um%20evento." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp (49) 98807-5176</a>
+<section id="orcamento">
+  <div class="wrap pad">
+    <h2 class="h2">Orçamento</h2>
+    <p class="lead">Preencha e a mensagem chega pronta no meu WhatsApp. Eu respondo rapidinho.</p>
+    <form id="quote-form" class="quote-form" novalidate>
+      <div class="field"><label for="f-nome">Seu nome *</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+      <div class="field"><label for="f-data">Data do evento *</label><input id="f-data" name="data" type="date" required></div>
+      <div class="field full"><label for="f-cidade">Cidade e local *</label><input id="f-cidade" name="cidade" placeholder="Ex.: Frei Rogério, salão da comunidade" required></div>
+      <div class="field"><label for="f-tipo">Tipo de evento</label><select id="f-tipo" name="tipo"><option value="">Escolha…</option><option>Aniversário</option><option>Festa privada</option><option>Casamento</option><option>Formatura</option><option>Bar ou clube</option><option>Evento ao ar livre / sunset</option><option>Evento de empresa</option><option>Outro</option></select></div>
+      <div class="field"><label for="f-duracao">Duração do set</label><select id="f-duracao" name="duracao"><option value="">Escolha…</option><option>1 hora</option><option>2 horas</option><option>3 horas</option><option>4 horas ou mais</option><option>Ainda não sei</option></select></div>
+      <div class="field"><label for="f-estilo">Estilo de música</label><select id="f-estilo" name="estilo"><option value="">Escolha…</option><option>Tech House</option><option>Afro House / Sunset</option><option>Funk / Mega Funk</option><option>Misturado (eletrônica + funk)</option><option>Ainda não sei</option></select></div>
+      <div class="field"><label for="f-som">O local tem som (caixas)?</label><select id="f-som" name="som"><option value="">Escolha…</option><option>Sim, o local tem som</option><option>Não tem som</option><option>Não sei</option></select></div>
+      <div class="field"><label for="f-convidados">Número de convidados</label><input id="f-convidados" name="convidados" inputmode="numeric" placeholder="Ex.: 80"></div>
+      <div class="field full"><label for="f-detalhes">Conte mais sobre o evento</label><textarea id="f-detalhes" name="detalhes" placeholder="Horário, tema da festa, músicas que não podem faltar…"></textarea></div>
+      <p class="form-error" role="alert"></p>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>Enviar pelo WhatsApp</button>
+        <button type="button" class="btn btn-ghost" data-send-email>Enviar por e-mail</button>
       </div>
-    </div>
+      <p class="form-note">Eu levo controladora, notebook, mesa e luzes. O som (caixas) fica por conta do local — se não tiver, me avise que a gente vê uma solução.</p>
+    </form>
+  </div>
+</section>
+
+<section id="contato" class="alt">
+  <div class="wrap pad">
+    <div class="contact">
+      <div>
+        <h2 class="h2">Booking</h2>
+        <p class="lead">Festas, clubes, eventos privados e aniversários.</p>
+        <a class="mail" href="mailto:djsolg@gmail.com">djsolg@gmail.com</a>
+        <div class="btns" style="margin-top:22px">
+          <a class="btn btn-primary" href="https://wa.me/5549988075176" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp (49) 98807-5176</a>
+          <a class="btn btn-ghost" href="epk.html">Ver o press kit</a>
+        </div>
+      </div>
     <div class="socials">
       <h3 style="font-size:22px;margin-bottom:4px">Siga o SolG</h3>
-      <a class="social" href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</span><small>@joaosolagna ↗</small></a>
-      <a class="social" href="https://www.youtube.com/@DJjSolG" target="_blank" rel="noopener">
-        <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg>YouTube</span><small>@DJjSolG ↗</small></a>
-      <a class="social" href="mailto:djsolg@gmail.com">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</span><small>djsolg@gmail.com</small></a>
+      <a class="social" href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</span><small>@joaosolagna ↗</small></a>
+      <a class="social" href="https://www.youtube.com/@DJjSolG" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg>YouTube</span><small>@DJjSolG ↗</small></a>
+      <a class="social" href="mailto:djsolg@gmail.com"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</span><small>djsolg@gmail.com</small></a>
+    </div>
+    </div>
+    <div class="rider">
+      <div class="rider-box"><h3>O que eu levo</h3><ul><li>Controladora Pioneer DJ DDJ-FLX2</li><li>Notebook com software de DJ</li><li>Mesa alta para a cabine</li><li>Todos os cabos de áudio e energia do equipamento</li><li>Iluminação: 2 bastões de LED e 1 bastão de luz JBL</li><li>Tripé e câmera para gravar o set</li></ul></div>
+      <div class="rider-box"><h3>O que preciso do local</h3><ul><li>Energia elétrica perto da cabine (tomadas para o notebook e as luzes)</li><li>Sistema de som do local (caixas/PA) com entrada para a controladora — eu levo os cabos</li></ul></div>
     </div>
   </div>
 </section>
 </main>
 
+<div class="fp" data-video="2fLveyACVVw">
+  <div class="fp-panel" role="region" aria-label="Ouvir o SolG">
+    <div class="fp-head"><span>Tocando agora: <b>Sunset Sino da Paz</b></span><button type="button" class="fp-close btn-ghost" style="background:none;border:0;color:var(--soft);cursor:pointer;font:inherit;min-height:32px">Fechar ✕</button></div>
+    <div class="fp-frame"></div>
+  </div>
+  <button type="button" class="fp-btn" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Ouvir o SolG</button>
+</div>
 <footer>
   <div class="wrap">
     <p><img src="assets/solg-mark.png" alt=""><span>© <span id="ano">2026</span> DJ SolG · João Pedro Solagna</span></p>
-    <p>Tech &amp; Afro House</p>
+    <p><a href="epk.html">Press kit</a> · Tech &amp; Afro House</p>
   </div>
 </footer>
-
-<script>
-// Esconde automaticamente datas que já passaram
-(function(){
-  var hoje = new Date(); hoje.setHours(0,0,0,0);
-  var restantes = 0;
-  document.querySelectorAll('.event[data-date]').forEach(function(ev){
-    var d = new Date(ev.getAttribute('data-date') + 'T23:59:59');
-    if (d < hoje) { ev.style.display = 'none'; } else { restantes++; }
-  });
-  if (!restantes) {
-    var vazio = document.querySelector('.empty'); if (vazio) vazio.style.display = 'block';
-    var teaser = document.querySelector('[data-event-teaser]'); if (teaser) teaser.style.display = 'none';
-  }
-  document.getElementById('ano').textContent = new Date().getFullYear();
-
-  // Player do Tidal: carrega só quando a pessoa clica
-  document.querySelectorAll('.pl').forEach(function(card){
-    var btn = card.querySelector('.pl-play');
-    btn.addEventListener('click', function(){
-      var box = card.querySelector('.pl-embed');
-      if (card.classList.contains('open')) {
-        box.innerHTML = ''; card.classList.remove('open'); btn.textContent = 'Ouvir aqui'; return;
-      }
-      var f = document.createElement('iframe');
-      f.src = 'https://embed.tidal.com/playlists/' + card.getAttribute('data-playlist');
-      f.title = 'Player do Tidal: ' + card.querySelector('.pl-name').textContent;
-      f.allow = 'encrypted-media';
-      f.setAttribute('sandbox','allow-same-origin allow-scripts allow-forms allow-popups');
-      box.appendChild(f); card.classList.add('open'); btn.textContent = 'Fechar player';
-    });
-  });
-})();
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
