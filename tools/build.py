@@ -39,6 +39,29 @@ SETS = [
             "en": "A sunset set at the Sino da Paz monument in Frei Rogério, Santa Catarina, Brazil, with afro house, deep house and vocal house to ride out the golden hour.",
         },
         "playlists": ["aa42687d-ead1-4111-9637-1cce16ba91ca"],
+        "tracklist": [
+            {"start": 0, "range": "00:00 – 30:00", "color": "#5B8CFF",
+             "name": {"pt": "Fase 1 · Aquecimento", "en": "Phase 1 · Warm-up"},
+             "mood": {"pt": "Vibe profunda", "en": "Deep vibes"},
+             "tracks": ["&ME – The Rapture Pt.III", "Masšh, Adam Port – All I Got", "Moderat – More Love (Rampa &ME Remix)",
+                        "Marten Lou – My Love for You", "Ankhoï – THE FUTURE", "Sébastien Léger – Lanarka"]},
+            {"start": 1800, "range": "30:00 – 60:00", "color": "#F0B45A",
+             "name": {"pt": "Fase 2 · Groove", "en": "Phase 2 · Groove"},
+             "mood": {"pt": "O sol caindo, a galera dançando", "en": "Sun going down, crowd dancing"},
+             "tracks": ["Origins – Sweet Love", "Luedji Luna, Maz – Banho de Folhas (Maz Remix)", "Rampa – Les Gout",
+                        "Adam Port – Move", "HUGEL – Patadas de Ahogado (Rework)", "Empire Of The Sun – Walking On A Dream (BLOND:ISH Remix)"]},
+            {"start": 3600, "range": "60:00 – 90:00", "color": "#FF6B5B",
+             "name": {"pt": "Fase 3 · Peak Time", "en": "Phase 3 · Peak Time"},
+             "mood": {"pt": "Luzes ligadas, pista quente", "en": "Lights on, floor on fire"},
+             "tracks": ["Disclosure – You &amp; Me (Rivo Remix)", "The Temper Trap – Sweet Disposition (VXSION Remix)",
+                        "CamelPhat – Cola (Club Mix)", "Warner Case – Summer on the Inside", "Carlita – Mind Off",
+                        "Tonic Walter – SIGN", "RÜFÜS DU SOL – On My Knees (Original Mix)"]},
+            {"start": 5400, "range": "90:00 – 120:00", "color": "#B98CFF",
+             "name": {"pt": "Fase 4 · Grand Finale", "en": "Phase 4 · Grand Finale"},
+             "mood": {"pt": "Épico e emocionante", "en": "Epic and emotional"},
+             "tracks": ["WhoMadeWho – Heartless (Alex Wann Remix)", "Jan Blomqvist – The Space In Between (Ben Böhmer Remix)",
+                        "RÜFÜS DU SOL – Innerbloom", "ODESZA – The Last Goodbye"]},
+        ],
     },
     {
         "slug": "funk-zirig", "video": "V6kiNZtof1I",
@@ -52,7 +75,7 @@ SETS = [
             "pt": "Set de funk gravado ao vivo na festa do Zirig, com os mega funks que fizeram a pista pular.",
             "en": "A funk set recorded live at Zirig's party, packed with the mega funk tracks that got the crowd jumping.",
         },
-        "playlists": ["11f5bb70-4451-4455-88c1-c7ed7c9eaf8f", "d8c4ec76-af31-4b2b-ae87-27aabc2e5730"],
+        "playlists": ["11f5bb70-4451-4455-88c1-c7ed7c9eaf8f"],
     },
 ]
 
@@ -146,9 +169,9 @@ T = {
         "bring": "O que eu levo", "need": "O que preciso do local", "epk_btn": "Ver o press kit",
         "follow": "Siga o SolG", "listen_solg": "Ouvir o SolG", "now": "Tocando agora:", "close": "Fechar",
         "footer_epk": "Press kit", "back": "← Voltar para o site", "watch_set": "Assista ao set",
-        "set_pl": "Playlists do set", "set_pl_lead": "As músicas que fazem parte deste set, no Tidal.",
+        "set_pl": "Playlist do set", "set_pl_lead": "As músicas que fazem parte deste set, no Tidal.",
         "set_photos": "Fotos", "set_cta": "Quer esse clima na sua festa?", "set_cta_btn": "Pedir orçamento",
-        "other_sets": "Outros sets",
+        "other_sets": "Outros sets", "tracklist": "Tracklist", "tl_lead": "As 23 faixas do set, em 4 fases. Clique no horário para pular para essa parte do vídeo.", "tl_play": "Ouvir a partir de",
         # press kit
         "epk_title": "Press kit — DJ SolG", "epk_save": "Salvar como PDF", "epk_site": "Ver o site",
         "epk_intro": "Tech House, Afro House e Funk para festas, sunsets e eventos.",
@@ -192,9 +215,9 @@ T = {
         "bring": "What I bring", "need": "What I need from the venue", "epk_btn": "View the press kit",
         "follow": "Follow SolG", "listen_solg": "Listen to SolG", "now": "Now playing:", "close": "Close",
         "footer_epk": "Press kit", "back": "← Back to the site", "watch_set": "Watch the set",
-        "set_pl": "Set playlists", "set_pl_lead": "The tracks behind this set, on TIDAL.",
+        "set_pl": "Set playlist", "set_pl_lead": "The tracks behind this set, on TIDAL.",
         "set_photos": "Photos", "set_cta": "Want this vibe at your party?", "set_cta_btn": "Get a quote",
-        "other_sets": "Other sets",
+        "other_sets": "Other sets", "tracklist": "Tracklist", "tl_lead": "All 23 tracks of the set, in 4 phases. Click a timestamp to jump to that part of the video.", "tl_play": "Play from",
         "epk_title": "Press kit — DJ SolG", "epk_save": "Save as PDF", "epk_site": "View the website",
         "epk_intro": "Tech House, Afro House and Funk for parties, sunsets and events.",
         "fact_name": "Name", "fact_styles": "Styles", "fact_set": "Format", "fact_set_v": "Sets from 1 to 4 hours",
@@ -531,6 +554,33 @@ def page_set(lang, s):
     cards = "\n".join(pl_card(lang, i, r) for i in s["playlists"])
     others = "\n".join(f'      <a class="thumb" href="{o["slug"]}.html"><img src="https://i.ytimg.com/vi/{o["video"]}/hqdefault.jpg" alt="{esc(o["title"][lang])}" loading="lazy" width="480" height="360"><span>{o["title"][lang]}</span></a>'
                        for o in SETS if o is not s)
+    tl_html = ""
+    if s.get("tracklist"):
+        n = 0
+        phases = []
+        for ph in s["tracklist"]:
+            items = []
+            for tr in ph["tracks"]:
+                n += 1
+                items.append(f'<li><span class="tl-n">{n:02d}</span>{tr}</li>')
+            phases.append(f"""      <div class="tl-phase" style="--ph:{ph['color']}">
+        <div class="tl-head">
+          <button type="button" class="tl-time" data-start="{ph['start']}" aria-label="{t['tl_play']} {ph['range'].split(' ')[0]}">{ICON_PLAY}{ph['range']}</button>
+          <div><h3>{ph['name'][lang]}</h3><p>{ph['mood'][lang]}</p></div>
+        </div>
+        <ol class="tl-list">{''.join(items)}</ol>
+      </div>""")
+        tl_html = f"""
+<section id="tracklist" class="alt">
+  <div class="wrap pad">
+    <h2 class="h2">{t['tracklist']}</h2>
+    <p class="lead">{t['tl_lead']}</p>
+    <div class="tl">
+{chr(10).join(phases)}
+    </div>
+  </div>
+</section>
+"""
     out.append(f"""
 <main>
 <section class="set-hero" style="border-top:0">
@@ -539,10 +589,10 @@ def page_set(lang, s):
     <p class="eyebrow">{s['eyebrow']}</p>
     <h1 class="set-title">{s['title'][lang]}</h1>
     <div class="set-meta">{tags}</div>
-    <div class="set-video">{yt_iframe(s['video'], 'DJ SolG — ' + s['title'][lang])}</div>
+    <div class="set-video" data-video="{s['video']}">{yt_iframe(s['video'], 'DJ SolG — ' + s['title'][lang])}</div>
   </div>
 </section>
-
+{tl_html}
 <section>
   <div class="wrap pad set-cols">
     <div>

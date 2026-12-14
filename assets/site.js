@@ -107,6 +107,72 @@
     });
   }
 
+  // Tracklist: pula o vídeo para o início de cada fase
+  var setVideo = document.querySelector('.set-video[data-video]');
+  document.querySelectorAll('.tl-time[data-start]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!setVideo) return;
+      var f = setVideo.querySelector('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + setVideo.getAttribute('data-video') +
+        '?start=' + b.getAttribute('data-start') + '&autoplay=1';
+      setVideo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+
+  // Easter egg: digite "semente" ou toque 5 vezes no logo grande
+  var EGG_TRACK = '5089536'; // Bezerra da Silva — A Semente (TIDAL)
+  var egg = null;
+  function abrirEgg() {
+    if (!egg) {
+      egg = document.createElement('div');
+      egg.className = 'egg';
+      egg.setAttribute('role', 'dialog');
+      egg.setAttribute('aria-modal', 'true');
+      egg.setAttribute('aria-label', 'Easter egg');
+      egg.innerHTML =
+        '<div class="egg-box">' +
+        '<svg class="seed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 15c0-3-2.5-5.5-7-5.5 0 3.5 2.5 5.5 7 5.5z"/></svg>' +
+        '<h2>' + (EN ? 'You found the seed' : 'Você achou a semente') + '</h2>' +
+        '<p>Bezerra da Silva — A Semente</p>' +
+        '<div class="egg-player"></div>' +
+        '<button type="button" class="egg-close">' + (EN ? 'Close' : 'Fechar') + '</button>' +
+        '</div>';
+      document.body.appendChild(egg);
+      egg.addEventListener('click', function (e) { if (e.target === egg) fecharEgg(); });
+      egg.querySelector('.egg-close').addEventListener('click', fecharEgg);
+    }
+    var f = document.createElement('iframe');
+    f.src = 'https://embed.tidal.com/tracks/' + EGG_TRACK;
+    f.title = 'TIDAL: Bezerra da Silva — A Semente';
+    f.allow = 'encrypted-media';
+    f.setAttribute('sandbox', 'allow-same-origin allow-scripts allow-forms allow-popups');
+    var box = egg.querySelector('.egg-player'); box.innerHTML = ''; box.appendChild(f);
+    egg.classList.add('show');
+    egg.querySelector('.egg-close').focus();
+  }
+  function fecharEgg() {
+    if (!egg) return;
+    egg.classList.remove('show'); egg.querySelector('.egg-player').innerHTML = '';
+  }
+  var digitado = '';
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { fecharEgg(); return; }
+    var alvo = e.target && e.target.tagName;
+    if (alvo === 'INPUT' || alvo === 'TEXTAREA' || alvo === 'SELECT') return;
+    if (!e.key || e.key.length !== 1) return;
+    digitado = (digitado + e.key.toLowerCase()).slice(-7);
+    if (digitado === 'semente' || digitado.slice(-4) === 'seed') { digitado = ''; abrirEgg(); }
+  });
+  var logo = document.querySelector('.hero h1 img');
+  if (logo) {
+    var toques = 0, timer = null;
+    logo.addEventListener('click', function () {
+      toques++; clearTimeout(timer);
+      timer = setTimeout(function () { toques = 0; }, 1500);
+      if (toques >= 5) { toques = 0; abrirEgg(); }
+    });
+  }
+
   // Press kit: botão de salvar em PDF
   document.querySelectorAll('[data-print]').forEach(function (b) {
     b.addEventListener('click', function () { window.print(); });
