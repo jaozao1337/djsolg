@@ -28,6 +28,7 @@ PLAYED = {"pt": ["Sunset Sino da Paz · Frei Rogério, SC", "Zirig"],
 SETS = [
     {
         "slug": "sunset-sino-da-paz", "video": "2fLveyACVVw",
+        "event_url": "https://jaozao1337.github.io/sunsetSino/",
         "cover": "assets/cover-sunset-sino-da-paz.jpg",
         "title": {"pt": "Sunset Sino da Paz", "en": "Sunset at Sino da Paz"},
         "tags": {"pt": ["06/09", "Frei Rogério, SC", "Afro · Deep · Vocal House"],
@@ -161,7 +162,7 @@ T = {
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.",
         "next": "Próxima data", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
         "sets_lead": "Dê o play aqui mesmo. Os sets novos saem primeiro no canal do YouTube.",
-        "set_page": "Ver a página do set →", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
+        "set_page": "Ver a página do set →", "event_page": "Página do evento ↗", "event_lead": "A página de divulgação que foi feita para o evento.", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
         "pl_lead": "As seleções do SolG no Tidal. Clique em \"Ouvir aqui\" para abrir o player; quem não assina o Tidal ouve trechos de 30 segundos.",
         "tracks": "faixas", "listen": "Ouvir aqui", "open_tidal": "Abrir no Tidal ↗",
         "agenda": "Próximas datas", "empty": "Novas datas em breve. Siga o <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> para saber primeiro." % INSTAGRAM,
@@ -207,7 +208,7 @@ T = {
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House and Funk DJ from Brazil. Sets, playlists, shows and booking.",
         "next": "Next show", "watch": "Watch the sets", "quote_btn": "Get a quote",
         "sets_lead": "Hit play right here. New sets drop first on the YouTube channel.",
-        "set_page": "Open the set page →", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
+        "set_page": "Open the set page →", "event_page": "Event page ↗", "event_lead": "The promo page made for the event (in Portuguese).", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
         "pl_lead": "SolG's selections on TIDAL. Click \"Listen here\" to open the player; non-subscribers hear 30-second previews.",
         "tracks": "tracks", "listen": "Listen here", "open_tidal": "Open in TIDAL ↗",
         "agenda": "Upcoming shows", "empty": "New dates coming soon. Follow <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> to hear first." % INSTAGRAM,
@@ -381,7 +382,7 @@ def page_index(lang):
           <p class="eyebrow">{s['eyebrow']}</p>
           <h3>{s['title'][lang]}</h3>
           <p class="meta">{s['meta'][lang]}</p>
-          <a class="more" href="sets/{s['slug']}.html">{t['set_page']}</a>
+          <p style="display:flex;flex-wrap:wrap;gap:0 20px"><a class="more" href="sets/{s['slug']}.html">{t['set_page']}</a>{(' <a class="more" href="' + s['event_url'] + '" target="_blank" rel="noopener">' + t['event_page'] + '</a>') if s.get('event_url') else ''}</p>
         </div>
       </article>""")
 
@@ -627,6 +628,7 @@ def page_set(lang, s):
     <p class="eyebrow">{s['eyebrow']}</p>
     <h1 class="set-title">{s['title'][lang]}</h1>
     <div class="set-meta">{tags}</div>
+    {('<p style="margin-top:18px"><a class="btn btn-ghost" href="' + s['event_url'] + '" target="_blank" rel="noopener" title="' + t['event_lead'] + '">' + t['event_page'] + '</a></p>') if s.get('event_url') else ''}
     <div class="set-video" data-video="{s['video']}">{yt_iframe(s['video'], 'DJ SolG — ' + s['title'][lang])}</div>
   </div>
 </section>
