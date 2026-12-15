@@ -256,3 +256,4 @@ footer img{height:26px;width:auto}
   a{color:#111}
 }
 body:has(.fp) footer .wrap{padding-bottom:96px}
+.tl-label{cursor:default}.tl-label:hover{background:transparent}

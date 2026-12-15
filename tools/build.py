@@ -65,23 +65,42 @@ SETS = [
     },
     {
         "slug": "funk-zirig", "video": "V6kiNZtof1I",
-        "cover": "assets/playlists/plays-for-zirig.jpg",
+        "cover": None,
         "title": {"pt": "Set de funk no Zirig", "en": "Funk set at Zirig"},
-        "tags": {"pt": ["Ao vivo", "Zirig", "Funk · Mega Funk"],
-                 "en": ["Live", "Zirig", "Funk · Mega Funk"]},
-        "eyebrow": "Funk",
+        "tags": {"pt": ["Ao vivo", "Zirig", "Tech House → Funk", "63 faixas"],
+                 "en": ["Live", "Zirig", "Tech House → Funk", "63 tracks"]},
+        "eyebrow": "Tech House · Funk",
         "meta": {"pt": "Ao vivo no Zirig", "en": "Live at Zirig"},
         "about": {
-            "pt": "Set de funk gravado ao vivo na festa do Zirig, com os mega funks que fizeram a pista pular.",
-            "en": "A funk set recorded live at Zirig's party, packed with the mega funk tracks that got the crowd jumping.",
+            "pt": "Set gravado ao vivo na festa do Zirig. Começa no tech house e vira um baile de mega funk, eletrofunk e submundo.",
+            "en": "Recorded live at Zirig's party. It opens with tech house and turns into a full baile of mega funk, eletrofunk and submundo.",
         },
-        "playlists": ["11f5bb70-4451-4455-88c1-c7ed7c9eaf8f"],
+        "playlists": [],
+        "tl_lead": {"pt": "As 63 faixas do set, na ordem em que foram tocadas.", "en": "All 63 tracks of the set, in the order they were played."},
+        "tracklist": [
+            {"start": None, "range": {"pt": "Faixas 01–11", "en": "Tracks 01–11"}, "color": "#B8E04A",
+             "name": {"pt": "Abertura · Tech House", "en": "Opening · Tech House"},
+             "mood": {"pt": "Groove para esquentar", "en": "Groove to warm up"},
+             "tracks": ["Bruno Furlan – Bongoloco (Extended)", "DJ LP – SUBMUNDO ONE MORE TIME", "Slow Sense – Mete Bala", "Eddy M – Naquele Pique", "DJ SHUA – House de Vagabundo", "Beltran – Tira A Roupa", "ENNE (BR) – No Rio", "MU540 – Vou Te Comer Doidão", "SEVEK – Assim", "PAWSA – Rendezvous", "Amine Edge – De Kenner"]},
+            {"start": None, "range": {"pt": "Faixas 12–26", "en": "Tracks 12–26"}, "color": "#F0B45A",
+             "name": {"pt": "Mega Funk", "en": "Mega Funk"},
+             "mood": {"pt": "A pista começa a pular", "en": "The floor starts jumping"},
+             "tracks": ["DJ Garcia – Mega Funk Bla Bla Bla", "mc buraga – UMA VEZ E TCHAU (feat. Mc Amandinha Zs)", "Dj Godí – MEGA FUNK DON JUAN", "DJ MUCA – MEGA DESANDE RETRÔ", "XHAKINHA – MEGA FUNK XHAKINHA PAGANDO DE MÁQUINA", "DJ Rodriz – MEGA PROCEDIMENTO DA CASA", "Dj Riquelmi – Ritmo Lilly Wood-mega funk", "DJ Holanda – SENTA SENTA (ANOS 2000)", "Dj Guilherme Borges – Ela Da Palinha", "DJ KELVEN SC – MEGA FUNK VERDE CABULOSO", "DJ Valle – MEGA U CAN'T TOUCH THIS", "DJ ZATELLI – MEGA MACETADA NAS DO JOB", "Kaue MC – Pique Anos 80", "Dj Brenno Paixão – Calor Tropical", "MC BN – Montagem Atari Mistery - Balança o Pepeitin"]},
+            {"start": None, "range": {"pt": "Faixas 27–40", "en": "Tracks 27–40"}, "color": "#5B8CFF",
+             "name": {"pt": "Eletrofunk", "en": "Eletrofunk"},
+             "mood": {"pt": "Medleys e eletrofunk", "en": "Medleys and eletrofunk"},
+             "tracks": ["Vinícius Santos – Agora Eu Vou Chama No Pumba - Vincius Santos, Felipe Original", "DJ HUNCHER – SE CONCENTRA ELETROFUNK", "Prexeco – ELA VÊ NOIS PASSANDO - NADIR NETTO, MC VITINHO AVASSALADOR", "CØRLEØNE – MEDLEY DO ADULTÉRIO", "murilo – EletroFunk - BOTA COM VONTADE", "Nadir Netto – SOLTEIRO EU VIM - NADIR NETTO, DJ RAYAN, MC TETEU", "Nadir Netto – EI MOTO TAXI - NADIR NETTO, DJ NETIM, MC Monik do Pix (ELETROFUNK)", "Nadir Netto – TOMA TRA TRA TRA - NADIR NETTO, DJ FOX, MC GW", "Lucas Nascimento – VEM CA PRA ME DAR ELETROFUNK (Dj Fonseca062)", "Prexeco – ELETROFUNK EU GOSTO DO BOLOLO - MC THAIZINHA, NADIR NETTO &amp; BRENDOW", "Brendow – Medley Brendow - (Mc’s Pedrinho, Magrinho, Larissa) v2", "DJ Huncher – LOST ELETROFUNK", "DJ MITO – Penelope Charmosa Vip Eletrofunk - DJ Mito &amp; Boladin 211 (Edit)", "Prexeco – ELETROFUNK SOCANDO FORTE - DJ SKIETER"]},
+            {"start": None, "range": {"pt": "Faixas 41–63", "en": "Tracks 41–63"}, "color": "#FF5BA8",
+             "name": {"pt": "Submundo &amp; Mandelão", "en": "Submundo &amp; Mandelão"},
+             "mood": {"pt": "O baile no talo até o fim", "en": "Full-on baile until the end"},
+             "tracks": ["Bezerra Da Silva – A Semente", "acltws – DJ RCS e DJ OREIA 074 - TACO NAS PIRANHA DA ZONA SUL (Slowed Reverb)", "DJ Cali – BRUXARIA YOU WILL SEE", "DJ John Saucer – BINGO LOUCO", "DJ Japão – ULTRA TURN DOWN", "JC NO BEAT – Fein Submundo", "Mc Morena – MTG TAPA NA CARA", "caiohot – AGRESSIVO DO NIRVANA", "DJ GP da ZL – FAIXA 02 - Orquestra Subverso (GP DA ZL) - Mc Santt", "Jhow – Baile Eletrônico", "DJ GP da ZL – FAIXA 03 - Beat Sintético (GP DA ZL) - MC DU JOB", "Dj GBR – SOCA SOCA DO SUBMUNDO (FUNK VERSION)", "HANAI – HANAI, COSTA - MIMOSA 8000", "Smu – Xereca Fenomenal", "Novin Yarp – Novin Yarp, petrus.wav Kevo - NA ONDA DA BOLHA", "DJ Ramonstro – BERIMBAU S4MU3L R0S4", "Chancel DJ – VAI SENTAR PRA TROPA", "DJ Akhenaton – BOCA DE PELO DO SUBMUNDO ( DJ AKHENATON X DJ BLACKZILLA )", "DJ Blakes – SICKO MANDELÃO (Live Version DJ Blakes)", "MC Marlon PH – FUMA DO KUNK 2 DJ Arana, MC Marlon PH e KN de Vila Velha", "shonci – CHEGOU 3", "GP DA ZL – Sorte", "DJ Blakes – Sensação Termica"]},
+        ],
     },
 ]
 
 PLAYLISTS = {  # id: (nome, faixas, capa, descrição pt, descrição en)
     "aa42687d-ead1-4111-9637-1cce16ba91ca": ("Sunset · Sino da Paz 06/09", 24, "sunset-sino-da-paz", "Afro, deep e vocal house do pôr do sol em Frei Rogério", "Afro, deep and vocal house from the Frei Rogério sunset"),
-    "11f5bb70-4451-4455-88c1-c7ed7c9eaf8f": ("Plays for Zirig", 57, "plays-for-zirig", "A seleção da festa no Zirig", "The selection from Zirig's party"),
+    "11f5bb70-4451-4455-88c1-c7ed7c9eaf8f": ("Plays for Zirig", 57, "plays-for-zirig", "Tech house para a noite toda", "Tech house all night long"),
     "40ef51d9-738f-4762-9b88-174f4165d5cf": ("Afro House Sunset", 135, "afro-house-sunset", "Afro house para o pôr do sol", "Afro house for sunset"),
     "1cbac26a-aa42-4b1a-8296-46b80beb45a5": ("Ma Sunset Season", 159, "ma-sunset-season", "A temporada de sunsets", "Sunset season"),
     "752e7354-6483-4d46-bd71-49cdd79f5a57": ("ELETROALL", 394, "eletroall", "Eletrônica de todos os estilos", "Electronic music of every style"),
@@ -94,11 +113,11 @@ PLAYLISTS = {  # id: (nome, faixas, capa, descrição pt, descrição en)
 
 PL_GROUPS = [
     ({"pt": "Sets que já toquei", "en": "Sets I've played"},
-     {"pt": "As músicas dos sets que estão nos vídeos acima.", "en": "The tracks from the sets in the videos above."},
-     ["aa42687d-ead1-4111-9637-1cce16ba91ca", "11f5bb70-4451-4455-88c1-c7ed7c9eaf8f"]),
-    ({"pt": "House &amp; Sunset", "en": "House &amp; Sunset"},
-     {"pt": "Para ouvir no fim de tarde e esquentar a pista.", "en": "For late afternoons and warming up the dance floor."},
-     ["40ef51d9-738f-4762-9b88-174f4165d5cf", "1cbac26a-aa42-4b1a-8296-46b80beb45a5", "752e7354-6483-4d46-bd71-49cdd79f5a57"]),
+     {"pt": "As músicas do set do Sino da Paz, que está no vídeo acima.", "en": "The tracks from the Sino da Paz set in the video above."},
+     ["aa42687d-ead1-4111-9637-1cce16ba91ca"]),
+    ({"pt": "House, Tech House &amp; Sunset", "en": "House, Tech House &amp; Sunset"},
+     {"pt": "Para o fim de tarde e para esquentar a pista.", "en": "For late afternoons and warming up the dance floor."},
+     ["11f5bb70-4451-4455-88c1-c7ed7c9eaf8f", "40ef51d9-738f-4762-9b88-174f4165d5cf", "1cbac26a-aa42-4b1a-8296-46b80beb45a5", "752e7354-6483-4d46-bd71-49cdd79f5a57"]),
     ({"pt": "Funk", "en": "Funk"},
      {"pt": "Mega funk, techno funk e os hits.", "en": "Mega funk, techno funk and the hits."},
      ["d8c4ec76-af31-4b2b-ae87-27aabc2e5730", "524c504f-32d4-4731-9283-2b8c0552b716", "7febcddd-f694-41b9-b138-3c3ead0d725c", "3d05ce19-5029-4ba5-89e7-6f37420f19c3", "dfc05be4-8d40-4f48-a00e-921e539c6a8e"]),
@@ -552,6 +571,20 @@ def page_set(lang, s):
     out = [head(lang, title, s["about"][lang], r), header(lang, r, home, other, False)]
     tags = "".join(f"<span>{x}</span>" for x in s["tags"][lang])
     cards = "\n".join(pl_card(lang, i, r) for i in s["playlists"])
+    cover_html = (f'<img class="set-cover" src="{r}{s["cover"]}" alt="{esc(s["title"][lang])}" loading="lazy" width="480" height="480">'
+                  if s.get("cover") else "")
+    photos_html = (f"""      <h2 class="h2">{t['set_photos']}</h2>
+      <div class="set-photos">
+        <a class="thumb" href="https://www.youtube.com/watch?v={s['video']}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{s['video']}/hqdefault.jpg" alt="{esc(s['title'][lang])}" loading="lazy" width="480" height="360"><span>YouTube ↗</span></a>
+        {cover_html}
+      </div>""" if s.get("cover") else f"""      <h2 class="h2">{t['about']}</h2>""")
+    pl_col = (f"""    <div>
+      <h2 class="h2">{t['set_pl']}</h2>
+      <p class="lead">{t['set_pl_lead']}</p>
+      <div class="pl-grid" style="grid-template-columns:1fr">
+{cards}
+      </div>
+    </div>""" if s["playlists"] else "")
     others = "\n".join(f'      <a class="thumb" href="{o["slug"]}.html"><img src="https://i.ytimg.com/vi/{o["video"]}/hqdefault.jpg" alt="{esc(o["title"][lang])}" loading="lazy" width="480" height="360"><span>{o["title"][lang]}</span></a>'
                        for o in SETS if o is not s)
     tl_html = ""
@@ -563,9 +596,14 @@ def page_set(lang, s):
             for tr in ph["tracks"]:
                 n += 1
                 items.append(f'<li><span class="tl-n">{n:02d}</span>{tr}</li>')
+            rng = ph["range"][lang] if isinstance(ph["range"], dict) else ph["range"]
+            if ph["start"] is None:
+                time_el = f'<span class="tl-time tl-label">{rng}</span>'
+            else:
+                time_el = f'<button type="button" class="tl-time" data-start="{ph["start"]}" aria-label="{t["tl_play"]} {rng.split(" ")[0]}">{ICON_PLAY}{rng}</button>'
             phases.append(f"""      <div class="tl-phase" style="--ph:{ph['color']}">
         <div class="tl-head">
-          <button type="button" class="tl-time" data-start="{ph['start']}" aria-label="{t['tl_play']} {ph['range'].split(' ')[0]}">{ICON_PLAY}{ph['range']}</button>
+          {time_el}
           <div><h3>{ph['name'][lang]}</h3><p>{ph['mood'][lang]}</p></div>
         </div>
         <ol class="tl-list">{''.join(items)}</ol>
@@ -574,7 +612,7 @@ def page_set(lang, s):
 <section id="tracklist" class="alt">
   <div class="wrap pad">
     <h2 class="h2">{t['tracklist']}</h2>
-    <p class="lead">{t['tl_lead']}</p>
+    <p class="lead">{s.get('tl_lead', {}).get(lang, t['tl_lead'])}</p>
     <div class="tl">
 {chr(10).join(phases)}
     </div>
@@ -596,20 +634,10 @@ def page_set(lang, s):
 <section>
   <div class="wrap pad set-cols">
     <div>
-      <h2 class="h2">{t['set_photos']}</h2>
-      <div class="set-photos">
-        <a class="thumb" href="https://www.youtube.com/watch?v={s['video']}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{s['video']}/hqdefault.jpg" alt="{esc(s['title'][lang])}" loading="lazy" width="480" height="360"><span>YouTube ↗</span></a>
-        <img class="set-cover" src="{r}{s['cover']}" alt="{esc(s['title'][lang])}" loading="lazy" width="480" height="480">
-      </div>
-      <p class="bio" style="margin-top:24px;color:var(--soft)">{s['about'][lang]}</p>
+{photos_html}
+      <p class="bio" style="{'margin-top:24px;' if s.get('cover') else ''}color:var(--soft)">{s['about'][lang]}</p>
     </div>
-    <div>
-      <h2 class="h2">{t['set_pl']}</h2>
-      <p class="lead">{t['set_pl_lead']}</p>
-      <div class="pl-grid" style="grid-template-columns:1fr">
-{cards}
-      </div>
-    </div>
+{pl_col}
   </div>
 </section>
 
