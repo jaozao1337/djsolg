@@ -281,6 +281,19 @@ T = {
 from urllib.parse import quote
 
 
+def _ver():
+    """Muda quando o estilo ou o script mudam, para o celular não usar versão antiga em cache."""
+    import hashlib
+    h = hashlib.md5()
+    for f in ("style.css", "site.js"):
+        with open(os.path.join(ROOT, "assets", f), "rb") as fh:
+            h.update(fh.read())
+    return h.hexdigest()[:8]
+
+
+VER = _ver()
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -311,7 +324,7 @@ def head(lang, title, desc, r):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{r}assets/style.css">
+<link rel="stylesheet" href="{r}assets/style.css?v={VER}">
 <script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -324,7 +337,7 @@ def header(lang, r, home, other_href):
     o = T[t["other"]]
     return f"""<header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="{home}#inicio"><img src="{r}assets/solg-mark.png" alt="" width="36" height="23">DJ SolG</a>
+    <a class="brand" href="{home}#inicio"><img src="{r}assets/solg-mark.png" alt="" width="36" height="23"><span>DJ SolG</span></a>
     <nav aria-label="{'Principal' if lang == 'pt' else 'Main'}">{links}<a class="lang" href="{other_href}" hreflang="{o['lang']}" lang="{o['lang']}" aria-label="{t['other_name']}">{t['other_label']}</a></nav>
   </div>
 </header>
@@ -339,7 +352,7 @@ def footer(lang, r, home):
     <p><a href="{home}epk.html">{t['press']}</a></p>
   </div>
 </footer>
-<script src="{r}assets/site.js"></script>
+<script src="{r}assets/site.js?v={VER}"></script>
 </body>
 </html>
 """
