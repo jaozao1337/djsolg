@@ -28,9 +28,14 @@ PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
         "name": {"pt": "Sunset no Sesteo", "en": "Sunset at Sesteo"},
         "place": "Sesteo Restaurante · Iomerê, SC",
         "maps": "https://www.google.com/maps/place/Sesteo+Restaurante/@-26.9820073,-51.2896202,866m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94e155004e369a1f:0x514e12ca4bb0ac15!8m2!3d-26.9820073!4d-51.2870453!16s%2Fg%2F11yzg5p0cq",
-        "video": "assets/eventos/sesteo-luzes",
-        "photos": [("assets/eventos/sesteo-cabine.jpg", {"pt": "DJ SolG na cabine do Sesteo", "en": "DJ SolG in the booth at Sesteo"}),
-                   ("assets/eventos/sesteo-mesa.jpg", {"pt": "Mesa de som e pista do Sunset no Sesteo", "en": "Mixer and dance floor at the Sesteo sunset"})],
+        "video": "assets/eventos/sesteo-pista",
+        "photos": [("assets/eventos/sesteo-ceu.jpg", {"pt": "Céu do pôr do sol sobre o Sesteo, com o varal de luzes", "en": "Sunset sky over Sesteo with string lights"}),
+                   ("assets/eventos/sesteo-cabine-dia.jpg", {"pt": "Cabine do DJ no Sesteo com o vale ao fundo", "en": "The DJ booth at Sesteo with the valley behind"}),
+                   ("assets/eventos/sesteo-pista-noite.jpg", {"pt": "Pista do Sesteo à noite, sob as luzes", "en": "The Sesteo dance floor at night under the lights"}),
+                   ("assets/eventos/sesteo-cabine.jpg", {"pt": "DJ SolG na cabine do Sesteo à noite", "en": "DJ SolG in the booth at Sesteo at night"})],
+        "reels": [("assets/eventos/sesteo-reel-dia", {"pt": "De dia, com o vale atrás", "en": "Daytime, valley behind"}),
+                  ("assets/eventos/sesteo-reel-pista", {"pt": "Pista lotada no pôr do sol", "en": "Packed floor at sunset"}),
+                  ("assets/eventos/sesteo-reel-noite", {"pt": "Quando a noite caiu", "en": "When night fell"})],
         "about": {"pt": "Pôr do sol no restaurante Sesteo, no interior de Iomerê: cabine sob o telhado de madeira, varal de luzes e house até a noite cair.",
                   "en": "Sunset at Sesteo restaurant in the countryside of Iomerê, Brazil: a booth under the wooden roof, string lights and house music until nightfall."},
     },
@@ -38,7 +43,7 @@ PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
         "show": "19/12", "show_en": "Dec 19",
         "name": {"pt": "Sunset privado", "en": "Private sunset"},
         "place": "Cabana X",
-        "maps": "", "video": "", "photos": [],
+        "maps": "", "video": "", "photos": [], "reels": [],
         "about": {"pt": "Evento fechado para convidados, do fim de tarde até a noite. Fotos em breve.",
                   "en": "A private, invite-only event from late afternoon into the night. Photos coming soon."},
     },
@@ -182,7 +187,7 @@ T = {
         "nav": [("#eventos", "Eventos"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "Sobre"), ("#galeria", "Galeria")],
         "hire": "Contratar", "title": "DJ SolG — Tech &amp; Afro House",
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.",
-        "next": "Próxima data", "last": "Último evento", "recent": "Últimos eventos", "recent_lead": "Os sunsets mais recentes, com fotos e vídeo de cada noite.", "maps": "Ver no mapa ↗", "private": "Evento privado", "hero_lead": "DJ de Tech House, Afro House e Funk para sunsets, festas e eventos. Controladora, luzes e câmera próprias — é só ter o som do local.", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
+        "next": "Próxima data", "last": "Último evento", "recent": "Últimos eventos", "recent_lead": "Os sunsets mais recentes, com fotos e vídeo de cada noite.", "maps": "Ver no mapa ↗", "private": "Evento privado", "live_at": "Ao vivo no", "sound_on": "Ligar som", "sound_off": "Tirar som", "hero_lead": "DJ de Tech House, Afro House e Funk para sunsets, festas e eventos. Controladora, luzes e câmera próprias — é só ter o som do local.", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
         "sets_lead": "Dê o play aqui mesmo. Os sets novos saem primeiro no canal do YouTube.",
         "set_page": "Ver a página do set →", "event_page": "Página do evento ↗", "event_lead": "A página de divulgação que foi feita para o evento.", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
         "pl_lead": "As seleções do SolG no Tidal. Clique em \"Ouvir aqui\" para abrir o player; quem não assina o Tidal ouve trechos de 30 segundos.",
@@ -192,7 +197,10 @@ T = {
         "bio": "Sou João Pedro Solagna, o DJ SolG. Sou eclético nas músicas e, neste momento, estou mergulhando no que é a música eletrônica — e levando essa descoberta para cada set.",
         "said": "Quem já ouviu", "gallery": "Galeria", "from_sets": "Dos sets no YouTube",
         "more_photos": "Mais fotos no Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
+        "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset no Sesteo · Iomerê, SC", "Pôr do sol rosa sobre o Sesteo, com o letreiro aceso"),
+                ("assets/eventos/sesteo-cabine-dia.jpg", "Sunset no Sesteo · Iomerê, SC", "Cabine do DJ com o vale verde ao fundo"),
+                ("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
+                ("assets/eventos/sesteo-noite.jpg", "Sunset no Sesteo · Iomerê, SC", "O Sesteo iluminado à noite"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset no Sesteo · Iomerê, SC", "Mesa de som iluminada com a pista ao fundo"),
                 ("assets/cover-sunset-sino-da-paz.jpg", "Sunset Sino da Paz · Frei Rogério, SC", "Cartaz do Sunset Sino da Paz"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "Capa Tech House All Night do DJ SolG"),
@@ -230,7 +238,7 @@ T = {
         "nav": [("#eventos", "Events"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "About"), ("#galeria", "Gallery")],
         "hire": "Book me", "title": "DJ SolG — Tech &amp; Afro House",
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House and Funk DJ from Brazil. Sets, playlists, shows and booking.",
-        "next": "Next show", "last": "Latest event", "recent": "Recent events", "recent_lead": "The latest sunsets, with photos and video from each night.", "maps": "View on map ↗", "private": "Private event", "hero_lead": "Tech House, Afro House and Funk DJ for sunsets, parties and events. I bring my own controller, lights and camera — all I need is the venue's sound system.", "watch": "Watch the sets", "quote_btn": "Get a quote",
+        "next": "Next show", "last": "Latest event", "recent": "Recent events", "recent_lead": "The latest sunsets, with photos and video from each night.", "maps": "View on map ↗", "private": "Private event", "live_at": "Live at", "sound_on": "Sound on", "sound_off": "Sound off", "hero_lead": "Tech House, Afro House and Funk DJ for sunsets, parties and events. I bring my own controller, lights and camera — all I need is the venue's sound system.", "watch": "Watch the sets", "quote_btn": "Get a quote",
         "sets_lead": "Hit play right here. New sets drop first on the YouTube channel.",
         "set_page": "Open the set page →", "event_page": "Event page ↗", "event_lead": "The promo page made for the event (in Portuguese).", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
         "pl_lead": "SolG's selections on TIDAL. Click \"Listen here\" to open the player; non-subscribers hear 30-second previews.",
@@ -240,7 +248,10 @@ T = {
         "bio": "I'm João Pedro Solagna, aka DJ SolG. My taste in music is eclectic, and right now I'm diving deep into electronic music — and bringing that discovery into every set.",
         "said": "What people say", "gallery": "Gallery", "from_sets": "From the YouTube sets",
         "more_photos": "More photos on Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
+        "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Pink sunset over Sesteo with its sign lit"),
+                ("assets/eventos/sesteo-cabine-dia.jpg", "Sunset at Sesteo · Iomerê, Brazil", "The DJ booth with the green valley behind"),
+                ("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
+                ("assets/eventos/sesteo-noite.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Sesteo lit up at night"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Lit-up mixer with the dance floor behind"),
                 ("assets/cover-sunset-sino-da-paz.jpg", "Sunset at Sino da Paz · Frei Rogério, Brazil", "Sunset at Sino da Paz poster"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "DJ SolG Tech House All Night cover"),
@@ -453,11 +464,16 @@ def page_index(lang):
         if pe["video"] or pe["photos"]:
             parts = []
             if pe["video"]:
-                parts.append(f'<video class="ev-video" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
+                parts.append(f'<video class="ev-video autoloop" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
             for src, alt in pe["photos"]:
                 parts.append(f'<img src="{r}{src}" alt="{esc(alt[lang])}" loading="lazy">')
             media = f'<div class="ev-media">{"".join(parts)}</div>'
         badge = f'<span class="ev-badge">{t["private"]}</span>' if not pe["maps"] else ""
+        reels = ""
+        if pe.get("reels"):
+            rr = "".join(f"""<figure class="reel"><video class="autoloop" src="{r}{v}.mp4" poster="{r}{v}.jpg" muted loop playsinline preload="none" aria-label="{esc(cap[lang])}"></video><button type="button" class="reel-sound" aria-pressed="false" data-on="{t['sound_on']}" data-off="{t['sound_off']}">{t['sound_on']}</button><figcaption>{cap[lang]}</figcaption></figure>""" for v, cap in pe["reels"])
+            short = pe["place"].split(" · ")[0].replace(" Restaurante", "")
+            reels = f"""      <div class="reels-wrap"><h3 class="reels-title">{t['live_at']} {short}</h3><div class="reels">{rr}</div></div>"""
         recent.append(f"""      <article class="ev{' ev-big' if media else ''}">
         {media}
         <div class="ev-info">
@@ -467,7 +483,8 @@ def page_index(lang):
           <p class="ev-about">{pe['about'][lang]}</p>
           {maps}
         </div>
-      </article>""")
+      </article>
+{reels}""")
     recent_html = "\n".join(recent)
 
     out.append(f"""
@@ -484,7 +501,7 @@ def page_index(lang):
         <a class="btn btn-ghost" href="#sets">{ICON_PLAY}{t['watch']}</a>
       </div>
     </div>
-    <figure class="hero-photo"><img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" width="720" height="1280" fetchpriority="high"><figcaption>{last['name'][lang]} · {last['show'] if lang == 'pt' else last['show_en']}</figcaption></figure>
+    <figure class="hero-photo"><video class="autoloop" src="{r}assets/eventos/sesteo-tocando-dia.mp4" poster="{r}assets/eventos/sesteo-tocando-dia.jpg" autoplay muted loop playsinline preload="auto" aria-label="{'DJ SolG tocando no Sesteo, com o vale ao fundo' if lang == 'pt' else 'DJ SolG playing at Sesteo with the valley behind'}"></video><figcaption>{last['name'][lang]} · {last['show'] if lang == 'pt' else last['show_en']}</figcaption></figure>
   </div>
 </section>
 
@@ -766,8 +783,9 @@ def page_epk(lang):
   </div>
 
   <div class="epk-photos">
-    <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
-    <img src="{r}assets/eventos/sesteo-mesa.jpg" alt="{esc(PAST_EVENTS[0]['photos'][1][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-cabine-dia.jpg" alt="{esc(PAST_EVENTS[0]['photos'][1][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][3][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-ceu.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
   </div>
   <section class="epk-sec"><h2>{t['epk_bio']}</h2><p class="bio" style="color:var(--soft)">{t['bio']}</p>
     <p style="margin-top:12px;color:var(--muted)">{styles}</p></section>

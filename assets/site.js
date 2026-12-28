@@ -188,6 +188,35 @@
       .catch(function () { /* contador público desligado ou sem conexão: fica escondido */ });
   }
 
+  // Vídeos em repetição: só tocam quando aparecem na tela (economiza bateria e dados)
+  var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var loops = document.querySelectorAll('video.autoloop');
+  if (loops.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting && !reduz) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else if (!en.isIntersecting) { v.pause(); }
+      });
+    }, { threshold: 0.35 });
+    loops.forEach(function (v) { if (reduz) { v.removeAttribute('autoplay'); v.pause(); } io.observe(v); });
+  }
+  // Botão de som dos vídeos curtos: só um com som por vez
+  document.querySelectorAll('.reel-sound').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.parentNode.querySelector('video');
+      var ligar = v.muted;
+      document.querySelectorAll('.reel').forEach(function (r) {
+        var vv = r.querySelector('video'), bb = r.querySelector('.reel-sound');
+        vv.muted = true; bb.setAttribute('aria-pressed', 'false'); bb.textContent = bb.getAttribute('data-on');
+      });
+      if (ligar) {
+        v.muted = false; var p = v.play(); if (p && p.catch) p.catch(function () {});
+        b.setAttribute('aria-pressed', 'true'); b.textContent = b.getAttribute('data-off');
+      }
+    });
+  });
+
   // Press kit: botão de salvar em PDF
   document.querySelectorAll('[data-print]').forEach(function (b) {
     b.addEventListener('click', function () { window.print(); });
