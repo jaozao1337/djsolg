@@ -579,7 +579,7 @@ def page_index(lang):
 </section>
 
 {quotes_section}
-<section id="galeria" class="alt">
+<section id="galeria">
   <div class="wrap pad">
     <h2 class="h2">{t['gallery']}</h2>
     <div class="gallery">
@@ -593,7 +593,7 @@ def page_index(lang):
   </div>
 </section>
 
-<section id="orcamento">
+<section id="orcamento" class="alt">
   <div class="wrap pad">
     <h2 class="h2">{t['quote']}</h2>
     <p class="lead">{t['quote_lead']}</p>
@@ -617,7 +617,7 @@ def page_index(lang):
   </div>
 </section>
 
-<section id="contato" class="alt">
+<section id="contato">
   <div class="wrap pad">
     <div class="contact">
       <div>
