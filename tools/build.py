@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 YOUTUBE = "https://www.youtube.com/@DJjSolG"
 INSTAGRAM = "https://www.instagram.com/joaosolagna/"
-EMAIL = "djsolg@gmail.com"
+EMAIL = "djjsolg@gmail.com"
 WHATS_LINK = "https://wa.me/5549988075176"
 WHATS_SHOW = "(49) 98807-5176"
 GOATCOUNTER = "https://djsolg.goatcounter.com/count"  # contador de visitas

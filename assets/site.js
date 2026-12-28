@@ -2,7 +2,7 @@
 (function () {
   var EN = (document.documentElement.lang || '').indexOf('en') === 0;
   var WHATS = '5549988075176';
-  var EMAIL = 'djsolg@gmail.com';
+  var EMAIL = 'djjsolg@gmail.com';
 
   // Ano no rodapé
   var ano = document.getElementById('ano');
