@@ -23,9 +23,9 @@
   <nav class="nav" aria-label="Principal">
     <a class="brand" href="#inicio" aria-label="DJ SolG"><img src="assets/solg-mark.png" alt="">DJ SOLG</a>
     <div class="links">
+      <a href="#eventos">Eventos</a>
       <a href="#sets">Sets</a>
       <a href="#playlists">Playlists</a>
-      <a href="#agenda">Agenda</a>
       <a href="#sobre">Sobre</a>
       <a href="#galeria">Galeria</a>
       <a class="pill" href="#orcamento">Contratar</a>
@@ -35,14 +35,47 @@
 </header>
 
 <main>
-<section id="inicio" class="hero">
+<section id="inicio" class="hero hero-split">
   <div class="wrap">
-    <p class="eyebrow">João Pedro Solagna</p>
-    <h1><img src="assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
-    <a class="next" href="#agenda" data-event-teaser><span>Próxima data</span><b>19/12</b><span>Setzada · Frei Rogério</span></a>
-    <div class="btns">
-      <a class="btn btn-primary" href="#sets"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Assistir aos sets</a>
-      <a class="btn btn-ghost" href="#orcamento">Pedir orçamento</a>
+    <div class="hero-text">
+      <p class="eyebrow">João Pedro Solagna</p>
+      <h1><img src="assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
+      <p class="hero-lead">DJ de Tech House, Afro House e Funk para sunsets, festas e eventos. Controladora, luzes e câmera próprias — é só ter o som do local.</p>
+      <a class="next" href="#eventos"><span>Último evento</span><b>26/12</b><span>Sunset no Sesteo · Iomerê, SC</span></a>
+      <div class="btns">
+        <a class="btn btn-primary" href="#orcamento">Pedir orçamento</a>
+        <a class="btn btn-ghost" href="#sets"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Assistir aos sets</a>
+      </div>
+    </div>
+    <figure class="hero-photo"><img src="assets/eventos/sesteo-cabine.jpg" alt="DJ SolG na cabine do Sesteo" width="720" height="1280" fetchpriority="high"><figcaption>Sunset no Sesteo · 26/12</figcaption></figure>
+  </div>
+</section>
+
+<section id="eventos" class="alt">
+  <div class="wrap pad">
+    <h2 class="h2">Últimos eventos</h2>
+    <p class="lead">Os sunsets mais recentes, com fotos e vídeo de cada noite.</p>
+    <div class="evs">
+      <article class="ev ev-big">
+        <div class="ev-media"><video class="ev-video" src="assets/eventos/sesteo-luzes.mp4" poster="assets/eventos/sesteo-luzes.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Sunset no Sesteo"></video><img src="assets/eventos/sesteo-cabine.jpg" alt="DJ SolG na cabine do Sesteo" loading="lazy"><img src="assets/eventos/sesteo-mesa.jpg" alt="Mesa de som e pista do Sunset no Sesteo" loading="lazy"></div>
+        <div class="ev-info">
+          <p class="ev-date">26/12</p>
+          <h3>Sunset no Sesteo </h3>
+          <p class="ev-place">Sesteo Restaurante · Iomerê, SC</p>
+          <p class="ev-about">Pôr do sol no restaurante Sesteo, no interior de Iomerê: cabine sob o telhado de madeira, varal de luzes e house até a noite cair.</p>
+          <a class="more" href="https://www.google.com/maps/place/Sesteo+Restaurante/@-26.9820073,-51.2896202,866m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94e155004e369a1f:0x514e12ca4bb0ac15!8m2!3d-26.9820073!4d-51.2870453!16s%2Fg%2F11yzg5p0cq" target="_blank" rel="noopener">Ver no mapa ↗</a>
+        </div>
+      </article>
+      <article class="ev">
+        
+        <div class="ev-info">
+          <p class="ev-date">19/12</p>
+          <h3>Sunset privado <span class="ev-badge">Evento privado</span></h3>
+          <p class="ev-place">Cabana X</p>
+          <p class="ev-about">Evento fechado para convidados, do fim de tarde até a noite. Fotos em breve.</p>
+          
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -220,15 +253,14 @@
   <div class="wrap pad">
     <h2 class="h2">Próximas datas</h2>
     <div class="events">
-      <div class="event" data-date="2026-12-19">
-        <p class="date">19/12</p>
-        <div><p class="name">Setzada</p><p class="place">Frei Rogério · SC</p></div>
-      </div>
+
       <p class="empty">Novas datas em breve. Siga o <a href="https://www.instagram.com/joaosolagna/" target="_blank" rel="noopener">@joaosolagna</a> para saber primeiro.</p>
     </div>
     <div class="played">
       <h3>Onde já toquei</h3>
       <ul>
+        <li>Sunset no Sesteo · Iomerê, SC</li>
+        <li>Sunset privado · Cabana X</li>
         <li>Sunset Sino da Paz · Frei Rogério, SC</li>
         <li>Zirig</li>
       </ul>
@@ -267,6 +299,8 @@
   <div class="wrap pad">
     <h2 class="h2">Galeria</h2>
     <div class="gallery">
+      <figure><img src="assets/eventos/sesteo-cabine.jpg" alt="DJ SolG na cabine do Sesteo, sob um varal de luzes" loading="lazy" width="900" height="900"><figcaption>Sunset no Sesteo · Iomerê, SC</figcaption></figure>
+      <figure><img src="assets/eventos/sesteo-mesa.jpg" alt="Mesa de som iluminada com a pista ao fundo" loading="lazy" width="900" height="900"><figcaption>Sunset no Sesteo · Iomerê, SC</figcaption></figure>
       <figure><img src="assets/cover-sunset-sino-da-paz.jpg" alt="Cartaz do Sunset Sino da Paz" loading="lazy" width="900" height="900"><figcaption>Sunset Sino da Paz · Frei Rogério, SC</figcaption></figure>
       <figure><img src="assets/cover-plays-for-ziri.jpg" alt="Capa Tech House All Night do DJ SolG" loading="lazy" width="900" height="900"><figcaption>Tech House All Night · Plays for Zirig</figcaption></figure>
       <figure><img src="assets/adesivo-solg.webp" alt="Adesivo neon do DJ SolG" loading="lazy" width="900" height="900"><figcaption>Adesivo DJ SolG</figcaption></figure>

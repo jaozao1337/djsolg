@@ -19,11 +19,33 @@ PLAYER_VIDEO = "2fLveyACVVw"  # set que toca no botão "Ouvir o SolG"
 
 # ---------------------------------------------------------------- dados
 EVENTS = [  # próximas datas (somem sozinhas depois que passam)
-    {"date": "2026-12-19", "show": "19/12", "name": "Setzada", "place": "Frei Rogério · SC"},
+    # {"date": "2027-01-10", "show": "10/01", "name": "Nome do evento", "place": "Local · Cidade, SC"},
 ]
 
-PLAYED = {"pt": ["Sunset Sino da Paz · Frei Rogério, SC", "Zirig"],
-          "en": ["Sunset at Sino da Paz · Frei Rogério, SC", "Zirig"]}
+PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
+    {
+        "show": "26/12", "show_en": "Dec 26",
+        "name": {"pt": "Sunset no Sesteo", "en": "Sunset at Sesteo"},
+        "place": "Sesteo Restaurante · Iomerê, SC",
+        "maps": "https://www.google.com/maps/place/Sesteo+Restaurante/@-26.9820073,-51.2896202,866m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94e155004e369a1f:0x514e12ca4bb0ac15!8m2!3d-26.9820073!4d-51.2870453!16s%2Fg%2F11yzg5p0cq",
+        "video": "assets/eventos/sesteo-luzes",
+        "photos": [("assets/eventos/sesteo-cabine.jpg", {"pt": "DJ SolG na cabine do Sesteo", "en": "DJ SolG in the booth at Sesteo"}),
+                   ("assets/eventos/sesteo-mesa.jpg", {"pt": "Mesa de som e pista do Sunset no Sesteo", "en": "Mixer and dance floor at the Sesteo sunset"})],
+        "about": {"pt": "Pôr do sol no restaurante Sesteo, no interior de Iomerê: cabine sob o telhado de madeira, varal de luzes e house até a noite cair.",
+                  "en": "Sunset at Sesteo restaurant in the countryside of Iomerê, Brazil: a booth under the wooden roof, string lights and house music until nightfall."},
+    },
+    {
+        "show": "19/12", "show_en": "Dec 19",
+        "name": {"pt": "Sunset privado", "en": "Private sunset"},
+        "place": "Cabana X",
+        "maps": "", "video": "", "photos": [],
+        "about": {"pt": "Evento fechado para convidados, do fim de tarde até a noite. Fotos em breve.",
+                  "en": "A private, invite-only event from late afternoon into the night. Photos coming soon."},
+    },
+]
+
+PLAYED = {"pt": ["Sunset no Sesteo · Iomerê, SC", "Sunset privado · Cabana X", "Sunset Sino da Paz · Frei Rogério, SC", "Zirig"],
+          "en": ["Sunset at Sesteo · Iomerê, SC", "Private sunset · Cabana X", "Sunset at Sino da Paz · Frei Rogério, SC", "Zirig"]}
 
 SETS = [
     {
@@ -157,10 +179,10 @@ RIDER = {
 T = {
     "pt": {
         "lang": "pt-BR", "other": "en", "other_label": "EN", "other_name": "English",
-        "nav": [("#sets", "Sets"), ("#playlists", "Playlists"), ("#agenda", "Agenda"), ("#sobre", "Sobre"), ("#galeria", "Galeria")],
+        "nav": [("#eventos", "Eventos"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "Sobre"), ("#galeria", "Galeria")],
         "hire": "Contratar", "title": "DJ SolG — Tech &amp; Afro House",
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.",
-        "next": "Próxima data", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
+        "next": "Próxima data", "last": "Último evento", "recent": "Últimos eventos", "recent_lead": "Os sunsets mais recentes, com fotos e vídeo de cada noite.", "maps": "Ver no mapa ↗", "private": "Evento privado", "hero_lead": "DJ de Tech House, Afro House e Funk para sunsets, festas e eventos. Controladora, luzes e câmera próprias — é só ter o som do local.", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
         "sets_lead": "Dê o play aqui mesmo. Os sets novos saem primeiro no canal do YouTube.",
         "set_page": "Ver a página do set →", "event_page": "Página do evento ↗", "event_lead": "A página de divulgação que foi feita para o evento.", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
         "pl_lead": "As seleções do SolG no Tidal. Clique em \"Ouvir aqui\" para abrir o player; quem não assina o Tidal ouve trechos de 30 segundos.",
@@ -170,7 +192,9 @@ T = {
         "bio": "Sou João Pedro Solagna, o DJ SolG. Sou eclético nas músicas e, neste momento, estou mergulhando no que é a música eletrônica — e levando essa descoberta para cada set.",
         "said": "Quem já ouviu", "gallery": "Galeria", "from_sets": "Dos sets no YouTube",
         "more_photos": "Mais fotos no Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/cover-sunset-sino-da-paz.jpg", "Sunset Sino da Paz · Frei Rogério, SC", "Cartaz do Sunset Sino da Paz"),
+        "gal": [("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
+                ("assets/eventos/sesteo-mesa.jpg", "Sunset no Sesteo · Iomerê, SC", "Mesa de som iluminada com a pista ao fundo"),
+                ("assets/cover-sunset-sino-da-paz.jpg", "Sunset Sino da Paz · Frei Rogério, SC", "Cartaz do Sunset Sino da Paz"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "Capa Tech House All Night do DJ SolG"),
                 ("assets/adesivo-solg.webp", "Adesivo DJ SolG", "Adesivo neon do DJ SolG")],
         "quote": "Orçamento", "quote_lead": "Preencha e a mensagem chega pronta no meu WhatsApp. Eu respondo rapidinho.",
@@ -203,10 +227,10 @@ T = {
     },
     "en": {
         "lang": "en", "other": "pt", "other_label": "PT", "other_name": "Português",
-        "nav": [("#sets", "Sets"), ("#playlists", "Playlists"), ("#agenda", "Shows"), ("#sobre", "About"), ("#galeria", "Gallery")],
+        "nav": [("#eventos", "Events"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "About"), ("#galeria", "Gallery")],
         "hire": "Book me", "title": "DJ SolG — Tech &amp; Afro House",
         "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House and Funk DJ from Brazil. Sets, playlists, shows and booking.",
-        "next": "Next show", "watch": "Watch the sets", "quote_btn": "Get a quote",
+        "next": "Next show", "last": "Latest event", "recent": "Recent events", "recent_lead": "The latest sunsets, with photos and video from each night.", "maps": "View on map ↗", "private": "Private event", "hero_lead": "Tech House, Afro House and Funk DJ for sunsets, parties and events. I bring my own controller, lights and camera — all I need is the venue's sound system.", "watch": "Watch the sets", "quote_btn": "Get a quote",
         "sets_lead": "Hit play right here. New sets drop first on the YouTube channel.",
         "set_page": "Open the set page →", "event_page": "Event page ↗", "event_lead": "The promo page made for the event (in Portuguese).", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
         "pl_lead": "SolG's selections on TIDAL. Click \"Listen here\" to open the player; non-subscribers hear 30-second previews.",
@@ -216,7 +240,9 @@ T = {
         "bio": "I'm João Pedro Solagna, aka DJ SolG. My taste in music is eclectic, and right now I'm diving deep into electronic music — and bringing that discovery into every set.",
         "said": "What people say", "gallery": "Gallery", "from_sets": "From the YouTube sets",
         "more_photos": "More photos on Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/cover-sunset-sino-da-paz.jpg", "Sunset at Sino da Paz · Frei Rogério, Brazil", "Sunset at Sino da Paz poster"),
+        "gal": [("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
+                ("assets/eventos/sesteo-mesa.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Lit-up mixer with the dance floor behind"),
+                ("assets/cover-sunset-sino-da-paz.jpg", "Sunset at Sino da Paz · Frei Rogério, Brazil", "Sunset at Sino da Paz poster"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "DJ SolG Tech House All Night cover"),
                 ("assets/adesivo-solg.webp", "DJ SolG sticker", "DJ SolG neon sticker")],
         "quote": "Get a quote", "quote_lead": "Fill this in and the message lands ready in my WhatsApp. I reply fast.",
@@ -371,7 +397,8 @@ def page_index(lang):
     r = rel(0 if lang == "pt" else 1)
     home = ""
     other = "en/" if lang == "pt" else "../"
-    ev = EVENTS[0]
+    ev = EVENTS[0] if EVENTS else None
+    last = PAST_EVENTS[0]
     out = [head(lang, t["title"], t["desc"], r), header(lang, r, home, other, True)]
 
     sets_html = []
@@ -412,18 +439,61 @@ def page_index(lang):
     f = t["f"]
     bring = "".join(f"<li>{g}</li>" for g in GEAR[lang])
     need = "".join(f"<li>{g}</li>" for g in RIDER[lang])
-    next_show = ev["show"] if lang == "pt" else ev["show"][3:] + "/" + ev["show"][:2]
+    if ev:
+        next_show = ev["show"] if lang == "pt" else ev["show"][3:] + "/" + ev["show"][:2]
+        teaser = f'<a class="next" href="#agenda" data-event-teaser><span>{t["next"]}</span><b>{next_show}</b><span>{ev["name"]} · {ev["place"].split(" ·")[0]}</span></a>'
+    else:
+        teaser = f'<a class="next" href="#eventos"><span>{t["last"]}</span><b>{last["show"] if lang == "pt" else last["show_en"]}</b><span>{last["name"][lang]} · {last["place"].split(" · ")[-1]}</span></a>'
+
+    recent = []
+    for pe in PAST_EVENTS:
+        date = pe["show"] if lang == "pt" else pe["show_en"]
+        maps = f'<a class="more" href="{pe["maps"]}" target="_blank" rel="noopener">{t["maps"]}</a>' if pe["maps"] else ""
+        media = ""
+        if pe["video"] or pe["photos"]:
+            parts = []
+            if pe["video"]:
+                parts.append(f'<video class="ev-video" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
+            for src, alt in pe["photos"]:
+                parts.append(f'<img src="{r}{src}" alt="{esc(alt[lang])}" loading="lazy">')
+            media = f'<div class="ev-media">{"".join(parts)}</div>'
+        badge = f'<span class="ev-badge">{t["private"]}</span>' if not pe["maps"] else ""
+        recent.append(f"""      <article class="ev{' ev-big' if media else ''}">
+        {media}
+        <div class="ev-info">
+          <p class="ev-date">{date}</p>
+          <h3>{pe['name'][lang]} {badge}</h3>
+          <p class="ev-place">{pe['place']}</p>
+          <p class="ev-about">{pe['about'][lang]}</p>
+          {maps}
+        </div>
+      </article>""")
+    recent_html = "\n".join(recent)
 
     out.append(f"""
 <main>
-<section id="inicio" class="hero">
+<section id="inicio" class="hero hero-split">
   <div class="wrap">
-    <p class="eyebrow">João Pedro Solagna</p>
-    <h1><img src="{r}assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
-    <a class="next" href="#agenda" data-event-teaser><span>{t['next']}</span><b>{next_show}</b><span>{ev['name']} · {ev['place'].split(' ·')[0]}</span></a>
-    <div class="btns">
-      <a class="btn btn-primary" href="#sets">{ICON_PLAY}{t['watch']}</a>
-      <a class="btn btn-ghost" href="#orcamento">{t['quote_btn']}</a>
+    <div class="hero-text">
+      <p class="eyebrow">João Pedro Solagna</p>
+      <h1><img src="{r}assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
+      <p class="hero-lead">{t['hero_lead']}</p>
+      {teaser}
+      <div class="btns">
+        <a class="btn btn-primary" href="#orcamento">{t['quote_btn']}</a>
+        <a class="btn btn-ghost" href="#sets">{ICON_PLAY}{t['watch']}</a>
+      </div>
+    </div>
+    <figure class="hero-photo"><img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" width="720" height="1280" fetchpriority="high"><figcaption>{last['name'][lang]} · {last['show'] if lang == 'pt' else last['show_en']}</figcaption></figure>
+  </div>
+</section>
+
+<section id="eventos" class="alt">
+  <div class="wrap pad">
+    <h2 class="h2">{t['recent']}</h2>
+    <p class="lead">{t['recent_lead']}</p>
+    <div class="evs">
+{recent_html}
     </div>
   </div>
 </section>
@@ -695,6 +765,10 @@ def page_epk(lang):
     </div>
   </div>
 
+  <div class="epk-photos">
+    <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-mesa.jpg" alt="{esc(PAST_EVENTS[0]['photos'][1][1][lang])}" loading="lazy">
+  </div>
   <section class="epk-sec"><h2>{t['epk_bio']}</h2><p class="bio" style="color:var(--soft)">{t['bio']}</p>
     <p style="margin-top:12px;color:var(--muted)">{styles}</p></section>
   <section class="epk-sec"><h2>{t['epk_sets']}</h2><ul class="epk-list">{sets}</ul>
