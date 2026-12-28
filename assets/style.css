@@ -307,3 +307,6 @@ body:has(.fp) footer .wrap{padding-bottom:96px}
   .ev-media{grid-template-columns:1fr 1fr}
   .ev-media video{grid-row:auto;grid-column:1/-1;aspect-ratio:4/5;height:auto}
 }
+
+.ev-media-2{grid-template-columns:1fr 1fr}
+@media (max-width:700px){ .ev-media-2 video{grid-column:auto;grid-row:span 2;aspect-ratio:auto;height:100%} }

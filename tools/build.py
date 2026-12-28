@@ -43,9 +43,11 @@ PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
         "show": "19/12", "show_en": "Dec 19",
         "name": {"pt": "Sunset privado", "en": "Private sunset"},
         "place": "Cabana Yuji · Frei Rogério, SC",
-        "maps": "", "video": "", "photos": [], "reels": [],
-        "about": {"pt": "Evento fechado para convidados, do fim de tarde até a noite. Fotos em breve.",
-                  "en": "A private, invite-only event from late afternoon into the night. Photos coming soon."},
+        "maps": "", "video": "assets/eventos/yuji-tocando", "reels": [],
+        "photos": [("assets/eventos/yuji-lago.jpg", {"pt": "DJ SolG na Cabana Yuji, com o lago e as araucárias ao fundo", "en": "DJ SolG at Cabana Yuji with the lake and araucaria trees behind"}),
+                   ("assets/eventos/yuji-controladora.jpg", {"pt": "Mãos na controladora durante o sunset na Cabana Yuji", "en": "Hands on the controller during the Cabana Yuji sunset"})],
+        "about": {"pt": "Sunset fechado para convidados na Cabana Yuji, em Frei Rogério: cabine na varanda, vista para o lago e as araucárias, e o céu ficando rosa.",
+                  "en": "An invite-only sunset at Cabana Yuji in Frei Rogério, Brazil: a booth on the porch overlooking the lake and araucaria trees as the sky turned pink."},
     },
 ]
 
@@ -202,6 +204,7 @@ T = {
                 ("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
                 ("assets/eventos/sesteo-noite.jpg", "Sunset no Sesteo · Iomerê, SC", "O Sesteo iluminado à noite"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset no Sesteo · Iomerê, SC", "Mesa de som iluminada com a pista ao fundo"),
+                ("assets/eventos/yuji-lago.jpg", "Sunset privado · Cabana Yuji, Frei Rogério, SC", "DJ SolG na Cabana Yuji, com o lago e as araucárias ao fundo"),
                 ("assets/cover-sunset-sino-da-paz.jpg", "Sunset Sino da Paz · Frei Rogério, SC", "Cartaz do Sunset Sino da Paz"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "Capa Tech House All Night do DJ SolG"),
                 ("assets/adesivo-solg.webp", "Adesivo DJ SolG", "Adesivo neon do DJ SolG")],
@@ -253,6 +256,7 @@ T = {
                 ("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
                 ("assets/eventos/sesteo-noite.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Sesteo lit up at night"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Lit-up mixer with the dance floor behind"),
+                ("assets/eventos/yuji-lago.jpg", "Private sunset · Cabana Yuji, Frei Rogério, Brazil", "DJ SolG at Cabana Yuji with the lake and araucaria trees behind"),
                 ("assets/cover-sunset-sino-da-paz.jpg", "Sunset at Sino da Paz · Frei Rogério, Brazil", "Sunset at Sino da Paz poster"),
                 ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "DJ SolG Tech House All Night cover"),
                 ("assets/adesivo-solg.webp", "DJ SolG sticker", "DJ SolG neon sticker")],
@@ -467,7 +471,7 @@ def page_index(lang):
                 parts.append(f'<video class="ev-video autoloop" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
             for src, alt in pe["photos"]:
                 parts.append(f'<img src="{r}{src}" alt="{esc(alt[lang])}" loading="lazy">')
-            media = f'<div class="ev-media">{"".join(parts)}</div>'
+            media = f'<div class="ev-media{" ev-media-2" if len(pe["photos"]) == 2 else ""}">{"".join(parts)}</div>'
         badge = f'<span class="ev-badge">{t["private"]}</span>' if not pe["maps"] else ""
         reels = ""
         if pe.get("reels"):
