@@ -42,15 +42,15 @@ PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
     {
         "show": "19/12", "show_en": "Dec 19",
         "name": {"pt": "Sunset privado", "en": "Private sunset"},
-        "place": "Cabana X",
+        "place": "Cabana X · Frei Rogério, SC",
         "maps": "", "video": "", "photos": [], "reels": [],
         "about": {"pt": "Evento fechado para convidados, do fim de tarde até a noite. Fotos em breve.",
                   "en": "A private, invite-only event from late afternoon into the night. Photos coming soon."},
     },
 ]
 
-PLAYED = {"pt": ["Sunset no Sesteo · Iomerê, SC", "Sunset privado · Cabana X", "Sunset Sino da Paz · Frei Rogério, SC", "Zirig"],
-          "en": ["Sunset at Sesteo · Iomerê, SC", "Private sunset · Cabana X", "Sunset at Sino da Paz · Frei Rogério, SC", "Zirig"]}
+PLAYED = {"pt": ["Sunset no Sesteo · Iomerê, SC", "Sunset privado · Cabana X, Frei Rogério, SC", "Sunset Sino da Paz · Frei Rogério, SC", "Evento privado · Zirig"],
+          "en": ["Sunset at Sesteo · Iomerê, SC", "Private sunset · Cabana X, Frei Rogério, SC", "Sunset at Sino da Paz · Frei Rogério, SC", "Private event · Zirig"]}
 
 SETS = [
     {
