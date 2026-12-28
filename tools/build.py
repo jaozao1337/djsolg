@@ -153,9 +153,7 @@ PL_GROUPS = [
      ["d8c4ec76-af31-4b2b-ae87-27aabc2e5730", "524c504f-32d4-4731-9283-2b8c0552b716", "7febcddd-f694-41b9-b138-3c3ead0d725c", "3d05ce19-5029-4ba5-89e7-6f37420f19c3", "dfc05be4-8d40-4f48-a00e-921e539c6a8e"]),
 ]
 
-TESTIMONIALS = [
-    ("animal!! esse meu primo toca muito!", "Zirig", {"pt": "primo", "en": "cousin"}),
-    ("amo meu namorado!", "Camille", {"pt": "namorada", "en": "girlfriend"}),
+TESTIMONIALS = [  # depoimentos: (frase, nome, {"pt": relação, "en": relação}); vazio = seção some
 ]
 
 GENRES = [
@@ -443,6 +441,15 @@ def page_index(lang):
       </div>""" for e in EVENTS)
     played = "\n".join(f"        <li>{p}</li>" for p in PLAYED[lang])
     genres = "\n".join(f'      <div class="genre"><b>{g}</b><span>{d[lang]}</span></div>' for g, d in GENRES)
+    quotes_section = (f"""<section id="depoimentos">
+  <div class="wrap pad">
+    <h2 class="h2">{t['said']}</h2>
+    <div class="quotes">
+{chr(10).join(f'      <figure class="quote"><blockquote>“{q}”</blockquote><figcaption><b>{who}</b> · {rel_[lang]}</figcaption></figure>' for q, who, rel_ in TESTIMONIALS)}
+    </div>
+  </div>
+</section>
+""" if TESTIMONIALS else "")
     quotes = "\n".join(f"""      <figure class="quote"><blockquote>“{q}”</blockquote><figcaption><b>{who}</b> · {rel_[lang]}</figcaption></figure>"""
                        for q, who, rel_ in TESTIMONIALS)
     gal = "\n".join(f'      <figure><img src="{r}{src}" alt="{esc(alt)}" loading="lazy" width="900" height="900"><figcaption>{cap}</figcaption></figure>'
@@ -571,15 +578,7 @@ def page_index(lang):
   </div>
 </section>
 
-<section id="depoimentos">
-  <div class="wrap pad">
-    <h2 class="h2">{t['said']}</h2>
-    <div class="quotes">
-{quotes}
-    </div>
-  </div>
-</section>
-
+{quotes_section}
 <section id="galeria" class="alt">
   <div class="wrap pad">
     <h2 class="h2">{t['gallery']}</h2>
@@ -795,8 +794,7 @@ def page_epk(lang):
   <section class="epk-sec"><h2>{t['epk_sets']}</h2><ul class="epk-list">{sets}</ul>
     <p style="margin-top:10px">YouTube: <a href="{YOUTUBE}">youtube.com/@DJjSolG</a></p></section>
   <section class="epk-sec"><h2>{t['played']}</h2><ul class="epk-list">{played}</ul></section>
-  <section class="epk-sec"><h2>{t['said']}</h2><ul class="epk-list">{quotes}</ul></section>
-  <section class="epk-sec"><h2>{t['epk_gear']}</h2><ul class="epk-list">{gear}</ul>
+{('  <section class="epk-sec"><h2>' + t['said'] + '</h2><ul class="epk-list">' + quotes + '</ul></section>' + chr(10)) if TESTIMONIALS else ''}  <section class="epk-sec"><h2>{t['epk_gear']}</h2><ul class="epk-list">{gear}</ul>
     <p style="margin-top:10px;color:var(--muted)">{t['epk_nogear']}</p></section>
   <section class="epk-sec"><h2>{t['epk_rider']}</h2><ul class="epk-list">{rider}</ul></section>
   <section class="epk-sec"><h2>{t['epk_contact']}</h2>
