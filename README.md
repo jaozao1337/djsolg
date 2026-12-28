@@ -1,26 +1,25 @@
 # DJ SolG
 
-Site oficial do DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk.
+Site do DJ SolG (João Pedro Solagna). Tech house, afro house e funk em Santa Catarina.
 
-Publicado com GitHub Pages: https://jaozao1337.github.io/djsolg/ (inglês em `/en/`).
+Publicado com GitHub Pages: https://jaozao1337.github.io/djsolg/ (inglês em /en/).
 
 ## Páginas
 
-- `index.html` — página principal (sets, playlists, agenda, sobre, depoimentos, galeria, orçamento, booking)
-- `epk.html` — press kit com rider técnico (botão "Salvar como PDF")
-- `sets/` — uma página para cada set do YouTube
-- `en/` — as mesmas páginas em inglês
+- index.html: abertura, agenda, sets, fotos, playlists, sobre e contato
+- epk.html: press kit, com botão para salvar em PDF
+- sets/: uma página por set, com a tracklist
+- en/: as mesmas páginas em inglês
 
 ## Como atualizar
 
-As páginas são geradas pelo script `tools/build.py`. Edite os dados no topo dele
-(próximas datas, sets, playlists, depoimentos, equipamento) e rode:
+As páginas saem do script tools/build.py. Edite os dados no começo do arquivo e rode:
 
 ```
 python3 tools/build.py
 ```
 
-- **Próximas datas:** lista `EVENTS`. Datas que já passaram somem sozinhas do site.
-- **Novo set:** adicione um item em `SETS` (código do vídeo do YouTube, título, descrição, playlists).
-- **Contador de visitas:** usa o GoatCounter (`djsolg.goatcounter.com`). O painel fica em https://djsolg.goatcounter.com depois que a conta for criada com esse código.
-- Estilos em `assets/style.css`; comportamento (players, formulário) em `assets/site.js`.
+- Nova data: lista EVENTS. Quando a data passa, ela some sozinha.
+- Evento realizado: lista PAST_EVENTS.
+- Novo set: lista SETS.
+- Textos: dicionário T, em português e inglês. Não use travessão.

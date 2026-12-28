@@ -70,27 +70,27 @@ SETS = [
         },
         "playlists": ["aa42687d-ead1-4111-9637-1cce16ba91ca"],
         "tracklist": [
-            {"start": 0, "range": "00:00 – 30:00", "color": "#5B8CFF",
+            {"start": 0, "range": "00:00 a 30:00", "color": "#5B8CFF",
              "name": {"pt": "Fase 1 · Aquecimento", "en": "Phase 1 · Warm-up"},
              "mood": {"pt": "Vibe profunda", "en": "Deep vibes"},
-             "tracks": ["&ME – The Rapture Pt.III", "Masšh, Adam Port – All I Got", "Moderat – More Love (Rampa &ME Remix)",
-                        "Marten Lou – My Love for You", "Ankhoï – THE FUTURE", "Sébastien Léger – Lanarka"]},
-            {"start": 1800, "range": "30:00 – 60:00", "color": "#F0B45A",
+             "tracks": ["&ME - The Rapture Pt.III", "Masšh, Adam Port - All I Got", "Moderat - More Love (Rampa &ME Remix)",
+                        "Marten Lou - My Love for You", "Ankhoï - THE FUTURE", "Sébastien Léger - Lanarka"]},
+            {"start": 1800, "range": "30:00 a 60:00", "color": "#F0B45A",
              "name": {"pt": "Fase 2 · Groove", "en": "Phase 2 · Groove"},
              "mood": {"pt": "O sol caindo, a galera dançando", "en": "Sun going down, crowd dancing"},
-             "tracks": ["Origins – Sweet Love", "Luedji Luna, Maz – Banho de Folhas (Maz Remix)", "Rampa – Les Gout",
-                        "Adam Port – Move", "HUGEL – Patadas de Ahogado (Rework)", "Empire Of The Sun – Walking On A Dream (BLOND:ISH Remix)"]},
-            {"start": 3600, "range": "60:00 – 90:00", "color": "#FF6B5B",
+             "tracks": ["Origins - Sweet Love", "Luedji Luna, Maz - Banho de Folhas (Maz Remix)", "Rampa - Les Gout",
+                        "Adam Port - Move", "HUGEL - Patadas de Ahogado (Rework)", "Empire Of The Sun - Walking On A Dream (BLOND:ISH Remix)"]},
+            {"start": 3600, "range": "60:00 a 90:00", "color": "#FF6B5B",
              "name": {"pt": "Fase 3 · Peak Time", "en": "Phase 3 · Peak Time"},
              "mood": {"pt": "Luzes ligadas, pista quente", "en": "Lights on, floor on fire"},
-             "tracks": ["Disclosure – You &amp; Me (Rivo Remix)", "The Temper Trap – Sweet Disposition (VXSION Remix)",
-                        "CamelPhat – Cola (Club Mix)", "Warner Case – Summer on the Inside", "Carlita – Mind Off",
-                        "Tonic Walter – SIGN", "RÜFÜS DU SOL – On My Knees (Original Mix)"]},
-            {"start": 5400, "range": "90:00 – 120:00", "color": "#B98CFF",
+             "tracks": ["Disclosure - You &amp; Me (Rivo Remix)", "The Temper Trap - Sweet Disposition (VXSION Remix)",
+                        "CamelPhat - Cola (Club Mix)", "Warner Case - Summer on the Inside", "Carlita - Mind Off",
+                        "Tonic Walter - SIGN", "RÜFÜS DU SOL - On My Knees (Original Mix)"]},
+            {"start": 5400, "range": "90:00 a 120:00", "color": "#B98CFF",
              "name": {"pt": "Fase 4 · Grand Finale", "en": "Phase 4 · Grand Finale"},
              "mood": {"pt": "Épico e emocionante", "en": "Epic and emotional"},
-             "tracks": ["WhoMadeWho – Heartless (Alex Wann Remix)", "Jan Blomqvist – The Space In Between (Ben Böhmer Remix)",
-                        "RÜFÜS DU SOL – Innerbloom", "ODESZA – The Last Goodbye"]},
+             "tracks": ["WhoMadeWho - Heartless (Alex Wann Remix)", "Jan Blomqvist - The Space In Between (Ben Böhmer Remix)",
+                        "RÜFÜS DU SOL - Innerbloom", "ODESZA - The Last Goodbye"]},
         ],
     },
     {
@@ -108,22 +108,22 @@ SETS = [
         "playlists": [],
         "tl_lead": {"pt": "As 63 faixas do set, na ordem em que foram tocadas.", "en": "All 63 tracks of the set, in the order they were played."},
         "tracklist": [
-            {"start": None, "range": {"pt": "Faixas 01–11", "en": "Tracks 01–11"}, "color": "#B8E04A",
+            {"start": None, "range": {"pt": "Faixas 01 a 11", "en": "Tracks 01 to 11"}, "color": "#B8E04A",
              "name": {"pt": "Abertura · Tech House", "en": "Opening · Tech House"},
              "mood": {"pt": "Groove para esquentar", "en": "Groove to warm up"},
-             "tracks": ["Bruno Furlan – Bongoloco (Extended)", "DJ LP – SUBMUNDO ONE MORE TIME", "Slow Sense – Mete Bala", "Eddy M – Naquele Pique", "DJ SHUA – House de Vagabundo", "Beltran – Tira A Roupa", "ENNE (BR) – No Rio", "MU540 – Vou Te Comer Doidão", "SEVEK – Assim", "PAWSA – Rendezvous", "Amine Edge – De Kenner"]},
-            {"start": None, "range": {"pt": "Faixas 12–26", "en": "Tracks 12–26"}, "color": "#F0B45A",
+             "tracks": ["Bruno Furlan - Bongoloco (Extended)", "DJ LP - SUBMUNDO ONE MORE TIME", "Slow Sense - Mete Bala", "Eddy M - Naquele Pique", "DJ SHUA - House de Vagabundo", "Beltran - Tira A Roupa", "ENNE (BR) - No Rio", "MU540 - Vou Te Comer Doidão", "SEVEK - Assim", "PAWSA - Rendezvous", "Amine Edge - De Kenner"]},
+            {"start": None, "range": {"pt": "Faixas 12 a 26", "en": "Tracks 12 to 26"}, "color": "#F0B45A",
              "name": {"pt": "Mega Funk", "en": "Mega Funk"},
              "mood": {"pt": "A pista começa a pular", "en": "The floor starts jumping"},
-             "tracks": ["DJ Garcia – Mega Funk Bla Bla Bla", "mc buraga – UMA VEZ E TCHAU (feat. Mc Amandinha Zs)", "Dj Godí – MEGA FUNK DON JUAN", "DJ MUCA – MEGA DESANDE RETRÔ", "XHAKINHA – MEGA FUNK XHAKINHA PAGANDO DE MÁQUINA", "DJ Rodriz – MEGA PROCEDIMENTO DA CASA", "Dj Riquelmi – Ritmo Lilly Wood-mega funk", "DJ Holanda – SENTA SENTA (ANOS 2000)", "Dj Guilherme Borges – Ela Da Palinha", "DJ KELVEN SC – MEGA FUNK VERDE CABULOSO", "DJ Valle – MEGA U CAN'T TOUCH THIS", "DJ ZATELLI – MEGA MACETADA NAS DO JOB", "Kaue MC – Pique Anos 80", "Dj Brenno Paixão – Calor Tropical", "MC BN – Montagem Atari Mistery - Balança o Pepeitin"]},
-            {"start": None, "range": {"pt": "Faixas 27–40", "en": "Tracks 27–40"}, "color": "#5B8CFF",
+             "tracks": ["DJ Garcia - Mega Funk Bla Bla Bla", "mc buraga - UMA VEZ E TCHAU (feat. Mc Amandinha Zs)", "Dj Godí - MEGA FUNK DON JUAN", "DJ MUCA - MEGA DESANDE RETRÔ", "XHAKINHA - MEGA FUNK XHAKINHA PAGANDO DE MÁQUINA", "DJ Rodriz - MEGA PROCEDIMENTO DA CASA", "Dj Riquelmi - Ritmo Lilly Wood-mega funk", "DJ Holanda - SENTA SENTA (ANOS 2000)", "Dj Guilherme Borges - Ela Da Palinha", "DJ KELVEN SC - MEGA FUNK VERDE CABULOSO", "DJ Valle - MEGA U CAN'T TOUCH THIS", "DJ ZATELLI - MEGA MACETADA NAS DO JOB", "Kaue MC - Pique Anos 80", "Dj Brenno Paixão - Calor Tropical", "MC BN - Montagem Atari Mistery - Balança o Pepeitin"]},
+            {"start": None, "range": {"pt": "Faixas 27 a 40", "en": "Tracks 27 to 40"}, "color": "#5B8CFF",
              "name": {"pt": "Eletrofunk", "en": "Eletrofunk"},
              "mood": {"pt": "Medleys e eletrofunk", "en": "Medleys and eletrofunk"},
-             "tracks": ["Vinícius Santos – Agora Eu Vou Chama No Pumba - Vincius Santos, Felipe Original", "DJ HUNCHER – SE CONCENTRA ELETROFUNK", "Prexeco – ELA VÊ NOIS PASSANDO - NADIR NETTO, MC VITINHO AVASSALADOR", "CØRLEØNE – MEDLEY DO ADULTÉRIO", "murilo – EletroFunk - BOTA COM VONTADE", "Nadir Netto – SOLTEIRO EU VIM - NADIR NETTO, DJ RAYAN, MC TETEU", "Nadir Netto – EI MOTO TAXI - NADIR NETTO, DJ NETIM, MC Monik do Pix (ELETROFUNK)", "Nadir Netto – TOMA TRA TRA TRA - NADIR NETTO, DJ FOX, MC GW", "Lucas Nascimento – VEM CA PRA ME DAR ELETROFUNK (Dj Fonseca062)", "Prexeco – ELETROFUNK EU GOSTO DO BOLOLO - MC THAIZINHA, NADIR NETTO &amp; BRENDOW", "Brendow – Medley Brendow - (Mc’s Pedrinho, Magrinho, Larissa) v2", "DJ Huncher – LOST ELETROFUNK", "DJ MITO – Penelope Charmosa Vip Eletrofunk - DJ Mito &amp; Boladin 211 (Edit)", "Prexeco – ELETROFUNK SOCANDO FORTE - DJ SKIETER"]},
-            {"start": None, "range": {"pt": "Faixas 41–63", "en": "Tracks 41–63"}, "color": "#FF5BA8",
+             "tracks": ["Vinícius Santos - Agora Eu Vou Chama No Pumba - Vincius Santos, Felipe Original", "DJ HUNCHER - SE CONCENTRA ELETROFUNK", "Prexeco - ELA VÊ NOIS PASSANDO - NADIR NETTO, MC VITINHO AVASSALADOR", "CØRLEØNE - MEDLEY DO ADULTÉRIO", "murilo - EletroFunk - BOTA COM VONTADE", "Nadir Netto - SOLTEIRO EU VIM - NADIR NETTO, DJ RAYAN, MC TETEU", "Nadir Netto - EI MOTO TAXI - NADIR NETTO, DJ NETIM, MC Monik do Pix (ELETROFUNK)", "Nadir Netto - TOMA TRA TRA TRA - NADIR NETTO, DJ FOX, MC GW", "Lucas Nascimento - VEM CA PRA ME DAR ELETROFUNK (Dj Fonseca062)", "Prexeco - ELETROFUNK EU GOSTO DO BOLOLO - MC THAIZINHA, NADIR NETTO &amp; BRENDOW", "Brendow - Medley Brendow - (Mc’s Pedrinho, Magrinho, Larissa) v2", "DJ Huncher - LOST ELETROFUNK", "DJ MITO - Penelope Charmosa Vip Eletrofunk - DJ Mito &amp; Boladin 211 (Edit)", "Prexeco - ELETROFUNK SOCANDO FORTE - DJ SKIETER"]},
+            {"start": None, "range": {"pt": "Faixas 41 a 63", "en": "Tracks 41 to 63"}, "color": "#FF5BA8",
              "name": {"pt": "Submundo &amp; Mandelão", "en": "Submundo &amp; Mandelão"},
              "mood": {"pt": "O baile no talo até o fim", "en": "Full-on baile until the end"},
-             "tracks": ["Bezerra Da Silva – A Semente", "acltws – DJ RCS e DJ OREIA 074 - TACO NAS PIRANHA DA ZONA SUL (Slowed Reverb)", "DJ Cali – BRUXARIA YOU WILL SEE", "DJ John Saucer – BINGO LOUCO", "DJ Japão – ULTRA TURN DOWN", "JC NO BEAT – Fein Submundo", "Mc Morena – MTG TAPA NA CARA", "caiohot – AGRESSIVO DO NIRVANA", "DJ GP da ZL – FAIXA 02 - Orquestra Subverso (GP DA ZL) - Mc Santt", "Jhow – Baile Eletrônico", "DJ GP da ZL – FAIXA 03 - Beat Sintético (GP DA ZL) - MC DU JOB", "Dj GBR – SOCA SOCA DO SUBMUNDO (FUNK VERSION)", "HANAI – HANAI, COSTA - MIMOSA 8000", "Smu – Xereca Fenomenal", "Novin Yarp – Novin Yarp, petrus.wav Kevo - NA ONDA DA BOLHA", "DJ Ramonstro – BERIMBAU S4MU3L R0S4", "Chancel DJ – VAI SENTAR PRA TROPA", "DJ Akhenaton – BOCA DE PELO DO SUBMUNDO ( DJ AKHENATON X DJ BLACKZILLA )", "DJ Blakes – SICKO MANDELÃO (Live Version DJ Blakes)", "MC Marlon PH – FUMA DO KUNK 2 DJ Arana, MC Marlon PH e KN de Vila Velha", "shonci – CHEGOU 3", "GP DA ZL – Sorte", "DJ Blakes – Sensação Termica"]},
+             "tracks": ["Bezerra Da Silva - A Semente", "acltws - DJ RCS e DJ OREIA 074 - TACO NAS PIRANHA DA ZONA SUL (Slowed Reverb)", "DJ Cali - BRUXARIA YOU WILL SEE", "DJ John Saucer - BINGO LOUCO", "DJ Japão - ULTRA TURN DOWN", "JC NO BEAT - Fein Submundo", "Mc Morena - MTG TAPA NA CARA", "caiohot - AGRESSIVO DO NIRVANA", "DJ GP da ZL - FAIXA 02 - Orquestra Subverso (GP DA ZL) - Mc Santt", "Jhow - Baile Eletrônico", "DJ GP da ZL - FAIXA 03 - Beat Sintético (GP DA ZL) - MC DU JOB", "Dj GBR - SOCA SOCA DO SUBMUNDO (FUNK VERSION)", "HANAI - HANAI, COSTA - MIMOSA 8000", "Smu - Xereca Fenomenal", "Novin Yarp - Novin Yarp, petrus.wav Kevo - NA ONDA DA BOLHA", "DJ Ramonstro - BERIMBAU S4MU3L R0S4", "Chancel DJ - VAI SENTAR PRA TROPA", "DJ Akhenaton - BOCA DE PELO DO SUBMUNDO ( DJ AKHENATON X DJ BLACKZILLA )", "DJ Blakes - SICKO MANDELÃO (Live Version DJ Blakes)", "MC Marlon PH - FUMA DO KUNK 2 DJ Arana, MC Marlon PH e KN de Vila Velha", "shonci - CHEGOU 3", "GP DA ZL - Sorte", "DJ Blakes - Sensação Termica"]},
         ],
     },
 ]
@@ -157,10 +157,10 @@ TESTIMONIALS = [  # depoimentos: (frase, nome, {"pt": relação, "en": relação
 ]
 
 GENRES = [
-    ("Tech House", {"pt": "124–128 BPM · pista quente", "en": "124–128 BPM · peak groove"}),
-    ("Afro House", {"pt": "118–124 BPM · percussão e groove", "en": "118–124 BPM · percussion and groove"}),
-    ("Organic House", {"pt": "110–120 BPM · pôr do sol", "en": "110–120 BPM · sunset"}),
-    ("Melodic Techno", {"pt": "122–128 BPM · emoção e pico", "en": "122–128 BPM · emotion and peak"}),
+    ("Tech House", {"pt": "124 a 128 BPM · pista quente", "en": "124 a 128 BPM · peak groove"}),
+    ("Afro House", {"pt": "118 a 124 BPM · percussão e groove", "en": "118 a 124 BPM · percussion and groove"}),
+    ("Organic House", {"pt": "110 a 120 BPM · pôr do sol", "en": "110 a 120 BPM · sunset"}),
+    ("Melodic Techno", {"pt": "122 a 128 BPM · emoção e pico", "en": "122 a 128 BPM · emotion and peak"}),
     ("Techno Funk", {"pt": "~128 BPM · grave forte", "en": "~128 BPM · heavy low end"}),
     ("Mega Funk", {"pt": "130 BPM · pista pulando", "en": "130 BPM · crowd jumping"}),
 ]
@@ -175,154 +175,142 @@ GEAR = {
 }
 RIDER = {
     "pt": ["Energia elétrica perto da cabine (tomadas para o notebook e as luzes)",
-           "Sistema de som do local (caixas/PA) com entrada para a controladora — eu levo os cabos"],
+           "Sistema de som do local (caixas/PA) com entrada para a controladora , eu levo os cabos"],
     "en": ["Power outlets near the booth (for the laptop and lights)",
-           "The venue's sound system (speakers/PA) with an input for the controller — I bring the cables"],
+           "The venue's sound system (speakers/PA) with an input for the controller , I bring the cables"],
 }
 
-# ---------------------------------------------------------------- textos
+
+# ---------------------------------------------------------------- textos revistos
+# Regras: nada de travessão; frases diretas; cada título diz o que a seção tem.
+
+PAST_EVENTS[0]["about"] = {
+    "pt": "Sunset no restaurante Sesteo, em Iomerê. Toquei do fim da tarde até a noite, numa cabine sob o telhado de madeira.",
+    "en": "Sunset at Sesteo restaurant in Iomerê. I played from late afternoon into the night, in a booth under the wooden roof.",
+}
+PAST_EVENTS[1]["about"] = {
+    "pt": "Sunset fechado para convidados na Cabana Yuji, em Frei Rogério, com vista para o lago.",
+    "en": "Invite-only sunset at Cabana Yuji in Frei Rogério, overlooking the lake.",
+}
+SETS[0]["about"] = {
+    "pt": "Set ao pôr do sol no Monumento Sino da Paz, em Frei Rogério. Afro house, deep house e vocal house, em duas horas.",
+    "en": "Sunset set at the Sino da Paz monument in Frei Rogério. Two hours of afro house, deep house and vocal house.",
+}
+SETS[1]["about"] = {
+    "pt": "Set gravado ao vivo numa festa privada no Zirig. Abre com tech house e segue com mega funk, eletrofunk e submundo.",
+    "en": "Recorded live at a private party at Zirig. It opens with tech house and moves into mega funk, eletrofunk and submundo.",
+}
+SETS[0]["meta"] = {"pt": "06/09 · Frei Rogério, SC · Afro, deep e vocal house", "en": "Sep 6 · Frei Rogério, SC · Afro, deep and vocal house"}
+SETS[1]["meta"] = {"pt": "Evento privado · Zirig · Tech house e funk", "en": "Private event · Zirig · Tech house and funk"}
+
+GEAR = {
+    "pt": ["Controladora Pioneer DJ DDJ-FLX2", "Notebook com software de DJ", "Mesa alta para a cabine",
+           "Cabos de áudio e energia", "Iluminação: 2 bastões de LED e 1 bastão de luz JBL", "Tripé e câmera para gravar o set"],
+    "en": ["Pioneer DJ DDJ-FLX2 controller", "Laptop with DJ software", "Tall DJ table",
+           "Audio and power cables", "Lighting: 2 LED bars and 1 JBL light stick", "Tripod and camera to record the set"],
+}
+RIDER = {
+    "pt": ["Tomadas perto da cabine, para o notebook e as luzes",
+           "Som do local (caixas ou PA) com entrada para a controladora. Os cabos eu levo."],
+    "en": ["Power outlets near the booth, for the laptop and lights",
+           "The venue's sound system (speakers or PA) with an input for the controller. I bring the cables."],
+}
+
+GALLERY = [  # fotos reais, na ordem em que aparecem
+    ("assets/eventos/sesteo-por-do-sol.jpg", 0, 0),
+    ("assets/eventos/sesteo-cabine.jpg", 0, 3),
+    ("assets/eventos/yuji-lago.jpg", 1, 0),
+]
+
 T = {
     "pt": {
         "lang": "pt-BR", "other": "en", "other_label": "EN", "other_name": "English",
-        "nav": [("#eventos", "Eventos"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "Sobre"), ("#galeria", "Galeria")],
-        "hire": "Contratar", "title": "DJ SolG — Tech &amp; Afro House",
-        "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House e Funk. Sets, playlists, agenda e orçamento para eventos.",
-        "next": "Próxima data", "last": "Último evento", "recent": "Últimos eventos", "recent_lead": "Os sunsets mais recentes, com fotos e vídeo de cada noite.", "maps": "Ver no mapa ↗", "private": "Evento privado", "live_at": "Ao vivo no", "sound_on": "Ligar som", "sound_off": "Tirar som", "hero_lead": "DJ de Tech House, Afro House e Funk para sunsets, festas e eventos. Controladora, luzes e câmera próprias — é só ter o som do local.", "watch": "Assistir aos sets", "quote_btn": "Pedir orçamento",
-        "sets_lead": "Dê o play aqui mesmo. Os sets novos saem primeiro no canal do YouTube.",
-        "set_page": "Ver a página do set →", "event_page": "Página do evento ↗", "event_lead": "A página de divulgação que foi feita para o evento.", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
-        "pl_lead": "As seleções do SolG no Tidal. Clique em \"Ouvir aqui\" para abrir o player; quem não assina o Tidal ouve trechos de 30 segundos.",
-        "tracks": "faixas", "listen": "Ouvir aqui", "open_tidal": "Abrir no Tidal ↗",
-        "agenda": "Agenda", "ended": "Encerrado", "region": "Santa Catarina, Brasil", "see_event": "Ver evento", "empty": "Novas datas em breve. Siga o <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> para saber primeiro." % INSTAGRAM,
-        "played": "Onde já toquei", "about": "Sobre",
-        "bio": "Sou João Pedro Solagna, o DJ SolG. Sou eclético nas músicas e, neste momento, estou mergulhando no que é a música eletrônica — e levando essa descoberta para cada set.",
-        "said": "Quem já ouviu", "gallery": "Galeria", "from_sets": "Dos sets no YouTube",
-        "more_photos": "Mais fotos no Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset no Sesteo · Iomerê, SC", "Pôr do sol rosa sobre o Sesteo, com o letreiro aceso"),
-                ("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
-                ("assets/eventos/sesteo-noite.jpg", "Sunset no Sesteo · Iomerê, SC", "O Sesteo iluminado à noite"),
-                ("assets/eventos/sesteo-mesa.jpg", "Sunset no Sesteo · Iomerê, SC", "Mesa de som iluminada com a pista ao fundo"),
-                ("assets/eventos/yuji-lago.jpg", "Sunset privado · Cabana Yuji, Frei Rogério, SC", "DJ SolG na Cabana Yuji, com o lago e as araucárias ao fundo"),
-                ("assets/cover-sunset-sino-da-paz.jpg", "Sunset Sino da Paz · Frei Rogério, SC", "Cartaz do Sunset Sino da Paz"),
-                ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "Capa Tech House All Night do DJ SolG"),
-                ("assets/adesivo-solg.webp", "Adesivo DJ SolG", "Adesivo neon do DJ SolG")],
-        "quote": "Orçamento", "quote_lead": "Preencha e a mensagem chega pronta no meu WhatsApp. Eu respondo rapidinho.",
-        "f": {"nome": "Seu nome", "data": "Data do evento", "cidade": "Cidade e local", "tipo": "Tipo de evento",
-              "duracao": "Duração do set", "estilo": "Estilo de música", "som": "O local tem som (caixas)?",
-              "convidados": "Número de convidados", "detalhes": "Conte mais sobre o evento",
-              "cidade_ph": "Ex.: Frei Rogério, salão da comunidade", "detalhes_ph": "Horário, tema da festa, músicas que não podem faltar…",
-              "conv_ph": "Ex.: 80"},
-        "tipos": ["Aniversário", "Festa privada", "Casamento", "Formatura", "Bar ou clube", "Evento ao ar livre / sunset", "Evento de empresa", "Outro"],
-        "duracoes": ["1 hora", "2 horas", "3 horas", "4 horas ou mais", "Ainda não sei"],
-        "estilos": ["Tech House", "Afro House / Sunset", "Funk / Mega Funk", "Misturado (eletrônica + funk)", "Ainda não sei"],
-        "sons": ["Sim, o local tem som", "Não tem som", "Não sei"],
-        "choose": "Escolha…", "send_wa": "Enviar pelo WhatsApp", "send_mail": "Enviar por e-mail",
-        "form_note": "Eu levo controladora, notebook, mesa e luzes. O som (caixas) fica por conta do local — se não tiver, me avise que a gente vê uma solução.",
-        "booking": "Booking", "booking_lead": "Festas, clubes, eventos privados e aniversários.",
-        "bring": "O que eu levo", "need": "O que preciso do local", "epk_btn": "Ver o press kit",
-        "follow": "Siga o SolG", "listen_solg": "Ouvir o SolG", "now": "Tocando agora:", "close": "Fechar",
-        "footer_epk": "Press kit", "visits": "visitas", "back": "← Voltar para o site", "watch_set": "Assista ao set",
-        "set_pl": "Playlist do set", "set_pl_lead": "As músicas que fazem parte deste set, no Tidal.",
-        "set_photos": "Fotos", "set_cta": "Quer esse clima na sua festa?", "set_cta_btn": "Pedir orçamento",
-        "other_sets": "Outros sets", "tracklist": "Tracklist", "tl_lead": "As 23 faixas do set, em 4 fases. Clique no horário para pular para essa parte do vídeo.", "tl_play": "Ouvir a partir de",
+        "nav": [("#agenda", "Agenda"), ("#sets", "Sets"), ("#fotos", "Fotos"), ("#contato", "Contato")],
+        "title": "DJ SolG · Tech house, afro house e funk em Santa Catarina",
+        "desc": "DJ SolG (João Pedro Solagna). Tech house, afro house e funk para sunsets, festas e eventos privados em Santa Catarina.",
+        "region": "Santa Catarina",
+        "hero": "DJ de tech house, afro house e funk. Toco em sunsets, festas e eventos privados.",
+        "hire": "Contratar pelo WhatsApp", "see_sets": "Ver os sets",
+        "agenda": "Agenda", "no_dates": "Nenhuma data marcada no momento.", "ended": "Encerrado",
+        "also": "Também toquei num evento privado no Zirig.",
+        "sets": "Sets", "tracklist": "Tracklist", "channel": "Canal no YouTube",
+        "photos": "Fotos", "sound_on": "Ligar som", "sound_off": "Tirar som",
+        "playlists": "Playlists no Tidal", "tracks": "faixas",
+        "about": "Sobre",
+        "bio": "Sou João Pedro Solagna, o DJ SolG. Toco tech house e afro house em sunsets e festas em Santa Catarina, e funk quando a festa pede. Já toquei no Sesteo, em Iomerê, na Cabana Yuji e no Monumento Sino da Paz, em Frei Rogério.",
+        "contact": "Contato",
+        "contact_lead": "Para contratar, mande a data, a cidade e o tipo de evento. Respondo pelo WhatsApp.",
+        "gear_line": "Levo controladora, notebook, mesa e luz. O local fornece o som.",
+        "press": "Press kit", "wa_text": "Olá, DJ SolG. Quero falar sobre um evento.",
+        "back": "Voltar ao site", "play_from": "Ouvir a partir de", "set_tl_lead": "Toque no horário para pular o vídeo até essa parte.",
+        "other_sets": "Outros sets",
         # press kit
-        "epk_title": "Press kit — DJ SolG", "epk_save": "Salvar como PDF", "epk_site": "Ver o site",
-        "epk_intro": "Tech House, Afro House e Funk para festas, sunsets e eventos.",
-        "fact_name": "Nome", "fact_styles": "Estilos", "fact_set": "Formato", "fact_set_v": "Sets de 1 a 4 horas",
-        "fact_contact": "Contato",
-        "epk_bio": "Bio", "epk_sets": "Sets em vídeo", "epk_gear": "Equipamento que eu levo",
-        "epk_rider": "Rider técnico (o que preciso do local)", "epk_nogear": "Não levo sistema de som (caixas/PA).",
-        "epk_contact": "Contato e booking",
+        "epk_title": "Press kit · DJ SolG", "epk_save": "Salvar em PDF",
+        "epk_styles": "Estilos", "epk_styles_v": "Tech house, afro house e funk", "epk_format": "Formato", "epk_format_v": "Sets de 1 a 4 horas",
+        "epk_region": "Região", "epk_videos": "Sets em vídeo", "epk_played": "Onde já toquei",
+        "epk_gear": "Equipamento que levo", "epk_rider": "O que preciso do local", "epk_nosound": "Não levo caixas de som.",
     },
     "en": {
         "lang": "en", "other": "pt", "other_label": "PT", "other_name": "Português",
-        "nav": [("#eventos", "Events"), ("#sets", "Sets"), ("#playlists", "Playlists"), ("#sobre", "About"), ("#galeria", "Gallery")],
-        "hire": "Book me", "title": "DJ SolG — Tech &amp; Afro House",
-        "desc": "DJ SolG (João Pedro Solagna) — Tech House, Afro House and Funk DJ from Brazil. Sets, playlists, shows and booking.",
-        "next": "Next show", "last": "Latest event", "recent": "Recent events", "recent_lead": "The latest sunsets, with photos and video from each night.", "maps": "View on map ↗", "private": "Private event", "live_at": "Live at", "sound_on": "Sound on", "sound_off": "Sound off", "hero_lead": "Tech House, Afro House and Funk DJ for sunsets, parties and events. I bring my own controller, lights and camera — all I need is the venue's sound system.", "watch": "Watch the sets", "quote_btn": "Get a quote",
-        "sets_lead": "Hit play right here. New sets drop first on the YouTube channel.",
-        "set_page": "Open the set page →", "event_page": "Event page ↗", "event_lead": "The promo page made for the event (in Portuguese).", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
-        "pl_lead": "SolG's selections on TIDAL. Click \"Listen here\" to open the player; non-subscribers hear 30-second previews.",
-        "tracks": "tracks", "listen": "Listen here", "open_tidal": "Open in TIDAL ↗",
-        "agenda": "Shows", "ended": "Past", "region": "Santa Catarina, Brazil", "see_event": "See event", "empty": "New dates coming soon. Follow <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> to hear first." % INSTAGRAM,
-        "played": "Where I've played", "about": "About",
-        "bio": "I'm João Pedro Solagna, aka DJ SolG. My taste in music is eclectic, and right now I'm diving deep into electronic music — and bringing that discovery into every set.",
-        "said": "What people say", "gallery": "Gallery", "from_sets": "From the YouTube sets",
-        "more_photos": "More photos on Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
-        "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Pink sunset over Sesteo with its sign lit"),
-                ("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
-                ("assets/eventos/sesteo-noite.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Sesteo lit up at night"),
-                ("assets/eventos/sesteo-mesa.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Lit-up mixer with the dance floor behind"),
-                ("assets/eventos/yuji-lago.jpg", "Private sunset · Cabana Yuji, Frei Rogério, Brazil", "DJ SolG at Cabana Yuji with the lake and araucaria trees behind"),
-                ("assets/cover-sunset-sino-da-paz.jpg", "Sunset at Sino da Paz · Frei Rogério, Brazil", "Sunset at Sino da Paz poster"),
-                ("assets/cover-plays-for-ziri.jpg", "Tech House All Night · Plays for Zirig", "DJ SolG Tech House All Night cover"),
-                ("assets/adesivo-solg.webp", "DJ SolG sticker", "DJ SolG neon sticker")],
-        "quote": "Get a quote", "quote_lead": "Fill this in and the message lands ready in my WhatsApp. I reply fast.",
-        "f": {"nome": "Your name", "data": "Event date", "cidade": "City and venue", "tipo": "Type of event",
-              "duracao": "Set length", "estilo": "Music style", "som": "Does the venue have a sound system?",
-              "convidados": "Number of guests", "detalhes": "Tell me more about the event",
-              "cidade_ph": "e.g. Frei Rogério, community hall", "detalhes_ph": "Time, party theme, must-play tracks…",
-              "conv_ph": "e.g. 80"},
-        "tipos": ["Birthday", "Private party", "Wedding", "Graduation", "Bar or club", "Outdoor / sunset event", "Corporate event", "Other"],
-        "duracoes": ["1 hour", "2 hours", "3 hours", "4 hours or more", "Not sure yet"],
-        "estilos": ["Tech House", "Afro House / Sunset", "Funk / Mega Funk", "Mixed (electronic + funk)", "Not sure yet"],
-        "sons": ["Yes, the venue has sound", "No sound system", "Not sure"],
-        "choose": "Choose…", "send_wa": "Send via WhatsApp", "send_mail": "Send by e-mail",
-        "form_note": "I bring the controller, laptop, table and lights. The sound system (speakers) is provided by the venue — if there isn't one, let me know and we'll sort it out.",
-        "booking": "Booking", "booking_lead": "Parties, clubs, private events and birthdays.",
-        "bring": "What I bring", "need": "What I need from the venue", "epk_btn": "View the press kit",
-        "follow": "Follow SolG", "listen_solg": "Listen to SolG", "now": "Now playing:", "close": "Close",
-        "footer_epk": "Press kit", "visits": "visits", "back": "← Back to the site", "watch_set": "Watch the set",
-        "set_pl": "Set playlist", "set_pl_lead": "The tracks behind this set, on TIDAL.",
-        "set_photos": "Photos", "set_cta": "Want this vibe at your party?", "set_cta_btn": "Get a quote",
-        "other_sets": "Other sets", "tracklist": "Tracklist", "tl_lead": "All 23 tracks of the set, in 4 phases. Click a timestamp to jump to that part of the video.", "tl_play": "Play from",
-        "epk_title": "Press kit — DJ SolG", "epk_save": "Save as PDF", "epk_site": "View the website",
-        "epk_intro": "Tech House, Afro House and Funk for parties, sunsets and events.",
-        "fact_name": "Name", "fact_styles": "Styles", "fact_set": "Format", "fact_set_v": "Sets from 1 to 4 hours",
-        "fact_contact": "Contact",
-        "epk_bio": "Bio", "epk_sets": "Video sets", "epk_gear": "Gear I bring",
-        "epk_rider": "Technical rider (what I need from the venue)", "epk_nogear": "I don't bring a sound system (speakers/PA).",
-        "epk_contact": "Contact and booking",
+        "nav": [("#agenda", "Shows"), ("#sets", "Sets"), ("#fotos", "Photos"), ("#contato", "Contact")],
+        "title": "DJ SolG · Tech house, afro house and funk in Santa Catarina, Brazil",
+        "desc": "DJ SolG (João Pedro Solagna). Tech house, afro house and funk for sunsets, parties and private events in Santa Catarina, Brazil.",
+        "region": "Santa Catarina, Brazil",
+        "hero": "Tech house, afro house and funk DJ. I play sunsets, parties and private events.",
+        "hire": "Book on WhatsApp", "see_sets": "Watch the sets",
+        "agenda": "Shows", "no_dates": "No upcoming dates right now.", "ended": "Past",
+        "also": "I also played a private event at Zirig.",
+        "sets": "Sets", "tracklist": "Tracklist", "channel": "YouTube channel",
+        "photos": "Photos", "sound_on": "Sound on", "sound_off": "Sound off",
+        "playlists": "Playlists on TIDAL", "tracks": "tracks",
+        "about": "About",
+        "bio": "I'm João Pedro Solagna, aka DJ SolG. I play tech house and afro house at sunsets and parties in Santa Catarina, Brazil, and funk when the party calls for it. I've played at Sesteo in Iomerê, at Cabana Yuji and at the Sino da Paz monument in Frei Rogério.",
+        "contact": "Contact",
+        "contact_lead": "To book me, send the date, the city and the type of event. I reply on WhatsApp.",
+        "gear_line": "I bring the controller, laptop, table and lights. The venue provides the sound system.",
+        "press": "Press kit", "wa_text": "Hi DJ SolG, I'd like to talk about an event.",
+        "back": "Back to the site", "play_from": "Play from", "set_tl_lead": "Tap a timestamp to jump to that part of the video.",
+        "other_sets": "Other sets",
+        "epk_title": "Press kit · DJ SolG", "epk_save": "Save as PDF",
+        "epk_styles": "Styles", "epk_styles_v": "Tech house, afro house and funk", "epk_format": "Format", "epk_format_v": "Sets from 1 to 4 hours",
+        "epk_region": "Region", "epk_videos": "Video sets", "epk_played": "Where I've played",
+        "epk_gear": "Gear I bring", "epk_rider": "What I need from the venue", "epk_nosound": "I don't bring speakers.",
     },
 }
 
-ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'
-ICON_YT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9L15.6 12z"/></svg>'
-ICON_IG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
-ICON_MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
-ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>'
+from urllib.parse import quote
 
 
 def esc(s):
     return html.escape(s, quote=True)
 
 
-def lang_dir(lang):
-    return "" if lang == "pt" else "en/"
-
-
 def rel(depth):
     return "../" * depth
 
 
-# ---------------------------------------------------------------- partes
+def wa(lang):
+    return WHATS_LINK + "?text=" + quote(T[lang]["wa_text"])
+
+
 def head(lang, title, desc, r):
     return f"""<!doctype html>
 <html lang="{T[lang]['lang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
+<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta property="og:title" content="{title}">
+<meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="https://jaozao1337.github.io/djsolg/assets/og-image.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#0C0C0B">
 <link rel="icon" type="image/png" href="{r}assets/favicon.png">
 <link rel="apple-touch-icon" href="{r}assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{r}assets/style.css">
 <script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -330,30 +318,25 @@ def head(lang, title, desc, r):
 """
 
 
-def header(lang, r, home, other_href, on_home):
+def header(lang, r, home, other_href):
     t = T[lang]
-    pre = "" if on_home else home
-    links = "\n".join(f'      <a href="{pre}{h}">{n}</a>' for h, n in t["nav"])
-    return f"""<header>
-  <nav class="nav" aria-label="Principal">
-    <a class="brand" href="{home}#inicio" aria-label="DJ SolG"><img src="{r}assets/solg-mark.png" alt="">DJ SOLG</a>
-    <div class="links">
-{links}
-      <a class="pill" href="{pre}#orcamento">{t['hire']}</a>
-      <a class="lang" href="{other_href}" hreflang="{T[t['other']]['lang']}" lang="{T[t['other']]['lang']}" aria-label="{t['other_name']}">{t['other_label']}</a>
-    </div>
-  </nav>
+    links = "".join(f'<a href="{home}{h}">{n}</a>' for h, n in t["nav"])
+    o = T[t["other"]]
+    return f"""<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="{home}#inicio"><img src="{r}assets/solg-mark.png" alt="" width="36" height="23">DJ SolG</a>
+    <nav aria-label="{'Principal' if lang == 'pt' else 'Main'}">{links}<a class="lang" href="{other_href}" hreflang="{o['lang']}" lang="{o['lang']}" aria-label="{t['other_name']}">{t['other_label']}</a></nav>
+  </div>
 </header>
 """
 
 
 def footer(lang, r, home):
     t = T[lang]
-    epk = home + "epk.html"
-    return f"""<footer>
-  <div class="wrap">
-    <p><img src="{r}assets/solg-mark.png" alt=""><span>© <span id="ano">2026</span> DJ SolG · João Pedro Solagna</span></p>
-    <p><span class="visits" data-visits hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b></b> {t['visits']}</span><a href="{epk}">{t['footer_epk']}</a> · Tech &amp; Afro House</p>
+    return f"""<footer class="foot">
+  <div class="wrap foot__in">
+    <p>© <span id="ano">2026</span> DJ SolG · João Pedro Solagna</p>
+    <p><a href="{home}epk.html">{t['press']}</a></p>
   </div>
 </footer>
 <script src="{r}assets/site.js"></script>
@@ -362,459 +345,252 @@ def footer(lang, r, home):
 """
 
 
-def yt_iframe(vid, title):
+def yt(vid, title):
     return (f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{esc(title)}" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
 
 
-def pl_card(lang, pid, r):
-    t = T[lang]
-    name, n, cover, dpt, den = PLAYLISTS[pid]
-    desc = dpt if lang == "pt" else den
-    alt = ("Capa da playlist " if lang == "pt" else "Cover of the playlist ") + name
-    return f"""        <article class="pl" data-playlist="{pid}">
-          <div class="pl-top">
-            <img class="pl-cover" src="{r}assets/playlists/{cover}.jpg" alt="{esc(alt)}" loading="lazy" width="112" height="112">
-            <div class="pl-body">
-              <p class="pl-name">{name}</p>
-              <p class="pl-meta">{n} {t['tracks']} · {desc}</p>
-              <div class="pl-actions"><button type="button" class="btn btn-primary pl-play">{t['listen']}</button><a class="pl-link" href="https://tidal.com/playlist/{pid}" target="_blank" rel="noopener">{t['open_tidal']}</a></div>
-            </div>
-          </div>
-          <div class="pl-embed"></div>
-        </article>"""
+def date_of(pe, lang):
+    return pe["show"] if lang == "pt" else pe["show_en"]
 
 
-def socials(lang):
-    t = T[lang]
-    return f"""    <div class="socials">
-      <h3 style="font-size:22px;margin-bottom:4px">{t['follow']}</h3>
-      <a class="social" href="{INSTAGRAM}" target="_blank" rel="noopener"><span>{ICON_IG}Instagram</span><small>@joaosolagna ↗</small></a>
-      <a class="social" href="{YOUTUBE}" target="_blank" rel="noopener"><span>{ICON_YT}YouTube</span><small>@DJjSolG ↗</small></a>
-      <a class="social" href="mailto:{EMAIL}"><span>{ICON_MAIL}E-mail</span><small>{EMAIL}</small></a>
-    </div>"""
+def photo_alt(ev, idx, lang):
+    if ev is None:
+        return idx[lang]
+    return PAST_EVENTS[ev]["photos"][idx][1][lang]
 
 
-def options(items, choose):
-    out = [f'<option value="">{choose}</option>']
-    out += [f"<option>{esc(i)}</option>" for i in items]
-    return "".join(out)
-
-
-# ---------------------------------------------------------------- páginas
+# ---------------------------------------------------------------- página inicial
 def page_index(lang):
     t = T[lang]
     r = rel(0 if lang == "pt" else 1)
-    home = ""
     other = "en/" if lang == "pt" else "../"
-    ev = EVENTS[0] if EVENTS else None
-    last = PAST_EVENTS[0]
-    out = [head(lang, t["title"], t["desc"], r), header(lang, r, home, other, True)]
+    out = [head(lang, t["title"], t["desc"], r), header(lang, r, "", other)]
 
-    sets_html = []
-    for s in SETS:
-        sets_html.append(f"""      <article class="video">
-        <div class="frame">{yt_iframe(s['video'], 'DJ SolG — ' + s['title'][lang])}</div>
-        <div class="info">
-          <p class="eyebrow">{s['eyebrow']}</p>
-          <h3>{s['title'][lang]}</h3>
-          <p class="meta">{s['meta'][lang]}</p>
-          <p style="display:flex;flex-wrap:wrap;gap:0 20px"><a class="more" href="sets/{s['slug']}.html">{t['set_page']}</a>{(' <a class="more" href="' + s['event_url'] + '" target="_blank" rel="noopener">' + t['event_page'] + '</a>') if s.get('event_url') else ''}</p>
-        </div>
-      </article>""")
+    upcoming = "".join(f"""
+      <li class="row" data-date="{e['date']}"><span class="row__date">{e['show'] if lang == 'pt' else e['show'][3:] + '/' + e['show'][:2]}</span><span class="row__name">{esc(e['name'])}</span><span class="row__place">{esc(e['place'])}</span><span class="row__tag row__tag--next">{'Próxima' if lang == 'pt' else 'Next'}</span></li>""" for e in EVENTS)
+    past = list(PAST_EVENTS)
+    past_rows = "".join(f"""
+      <li class="row row--past"><span class="row__date">{date_of(pe, lang)}</span><span class="row__name">{esc(pe['name'][lang])}</span><span class="row__place">{esc(pe['place'])}</span><span class="row__tag">{t['ended']}</span></li>""" for pe in past)
+    s0 = SETS[0]
+    past_rows += f"""
+      <li class="row row--past"><span class="row__date">{'06/09' if lang == 'pt' else 'Sep 6'}</span><span class="row__name">{esc(s0['title'][lang])}</span><span class="row__place">Monumento Sino da Paz · Frei Rogério, SC</span><span class="row__tag">{t['ended']}</span></li>"""
+    no_dates = f'<p class="note" data-no-dates{"" if not EVENTS else " hidden"}>{t["no_dates"]}</p>'
 
-    groups = []
-    for title, sub, ids in PL_GROUPS:
-        cards = "\n".join(pl_card(lang, i, r) for i in ids)
-        groups.append(f"""    <div class="pl-group">
-      <h3>{title[lang]}</h3>
-      <p class="pl-sub">{sub[lang]}</p>
-      <div class="pl-grid">
-{cards}
-      </div>
-    </div>""")
+    sets = "".join(f"""
+      <article class="set">
+        <div class="set__video">{yt(s['video'], 'DJ SolG, ' + s['title'][lang])}</div>
+        <h3>{esc(s['title'][lang])}</h3>
+        <p class="muted">{esc(s['meta'][lang])}</p>
+        <a class="link" href="sets/{s['slug']}.html">{t['tracklist']}</a>
+      </article>""" for s in SETS)
 
-    events = "\n".join(f"""      <div class="event" data-date="{e['date']}">
-        <p class="date">{e['show'] if lang == 'pt' else e['show'][3:] + '/' + e['show'][:2]}</p>
-        <div><p class="name">{e['name']}</p><p class="place">{e['place']}</p></div>
-      </div>""" for e in EVENTS)
-    played = "\n".join(f"        <li>{p}</li>" for p in PLAYED[lang])
-    past_list = [(pe["show"] if lang == "pt" else pe["show_en"], pe["name"][lang], pe["place"], "#eventos") for pe in PAST_EVENTS]
-    past_list.append(("06/09" if lang == "pt" else "Sep 6", SETS[0]["title"][lang], "Monumento Sino da Paz · Frei Rogério, SC", "sets/" + SETS[0]["slug"] + ".html"))
-    past_rows = "\n".join(f"""      <div class="event event-past">
-        <p class="date">{d}</p>
-        <div><p class="name">{n}</p><p class="place">{pl}</p></div>
-        <span class="ended">{t['ended']}</span><a class="more" href="{href}">{t['see_event']} →</a>
-      </div>""" for d, n, pl, href in past_list)
-    genres = "\n".join(f'      <div class="genre"><b>{g}</b><span>{d[lang]}</span></div>' for g, d in GENRES)
-    quotes_section = (f"""<section id="depoimentos">
-  <div class="wrap pad">
-    <h2 class="h2">{t['said']}</h2>
-    <div class="quotes">
-{chr(10).join(f'      <figure class="quote"><blockquote>“{q}”</blockquote><figcaption><b>{who}</b> · {rel_[lang]}</figcaption></figure>' for q, who, rel_ in TESTIMONIALS)}
-    </div>
-  </div>
-</section>
-""" if TESTIMONIALS else "")
-    quotes = "\n".join(f"""      <figure class="quote"><blockquote>“{q}”</blockquote><figcaption><b>{who}</b> · {rel_[lang]}</figcaption></figure>"""
-                       for q, who, rel_ in TESTIMONIALS)
-    gal = "\n".join(f'      <figure><img src="{r}{src}" alt="{esc(alt)}" loading="lazy" width="900" height="900"><figcaption>{cap}</figcaption></figure>'
-                    for src, cap, alt in t["gal"])
-    thumbs = "\n".join(f'      <a class="thumb" href="sets/{s["slug"]}.html"><img src="https://i.ytimg.com/vi/{s["video"]}/hqdefault.jpg" alt="{esc(s["title"][lang])}" loading="lazy" width="480" height="360"><span>{s["title"][lang]}</span></a>'
-                       for s in SETS)
-    f = t["f"]
-    bring = "".join(f"<li>{g}</li>" for g in GEAR[lang])
-    need = "".join(f"<li>{g}</li>" for g in RIDER[lang])
-    if ev:
-        next_show = ev["show"] if lang == "pt" else ev["show"][3:] + "/" + ev["show"][:2]
-        teaser = f'<a class="next" href="#agenda" data-event-teaser><span>{t["next"]}</span><b>{next_show}</b><span>{ev["name"]} · {ev["place"].split(" ·")[0]}</span></a>'
-    else:
-        teaser = f'<a class="next" href="#eventos"><span>{t["last"]}</span><b>{last["show"] if lang == "pt" else last["show_en"]}</b><span>{last["name"][lang]} · {last["place"].split(" · ")[-1]}</span></a>'
+    gal = "".join(f"""
+        <figure class="ph"><img src="{r}{src}" alt="{esc(photo_alt(ev, idx, lang))}" loading="lazy"></figure>""" for src, ev, idx in GALLERY)
+    reels = "".join(f"""
+        <figure class="reel"><video class="autoloop" src="{r}{v}.mp4" poster="{r}{v}.jpg" muted loop playsinline preload="none" aria-label="{esc(cap[lang])}"></video><button type="button" class="reel__sound" aria-pressed="false" data-on="{t['sound_on']}" data-off="{t['sound_off']}">{t['sound_on']}</button></figure>""" for v, cap in PAST_EVENTS[0]["reels"])
 
-    recent = []
-    for pe in PAST_EVENTS:
-        date = pe["show"] if lang == "pt" else pe["show_en"]
-        maps = f'<a class="more" href="{pe["maps"]}" target="_blank" rel="noopener">{t["maps"]}</a>' if pe["maps"] else ""
-        media = ""
-        if pe["video"] or pe["photos"]:
-            parts = []
-            if pe["video"]:
-                parts.append(f'<video class="ev-video autoloop" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
-            for src, alt in pe["photos"]:
-                parts.append(f'<img src="{r}{src}" alt="{esc(alt[lang])}" loading="lazy">')
-            cls = " ev-media-2" if (len(pe["photos"]) == 2 or not pe["video"]) else ""
-            media = f'<div class="ev-media{cls}">{"".join(parts)}</div>'
-        badge = f'<span class="ev-badge">{t["private"]}</span>' if not pe["maps"] else ""
-        reels = ""
-        if pe.get("reels"):
-            rr = "".join(f"""<figure class="reel"><video class="autoloop" src="{r}{v}.mp4" poster="{r}{v}.jpg" muted loop playsinline preload="none" aria-label="{esc(cap[lang])}"></video><button type="button" class="reel-sound" aria-pressed="false" data-on="{t['sound_on']}" data-off="{t['sound_off']}">{t['sound_on']}</button><figcaption>{cap[lang]}</figcaption></figure>""" for v, cap in pe["reels"])
-            short = pe["place"].split(" · ")[0].replace(" Restaurante", "")
-            reels = f"""      <div class="reels-wrap"><h3 class="reels-title">{t['live_at']} {short}</h3><div class="reels">{rr}</div></div>"""
-        recent.append(f"""      <article class="ev{' ev-big' if media else ''}">
-        {media}
-        <div class="ev-info">
-          <p class="ev-date">{date}</p>
-          <h3>{pe['name'][lang]} {badge}</h3>
-          <p class="ev-place">{pe['place']}</p>
-          <p class="ev-about">{pe['about'][lang]}</p>
-          {maps}
-        </div>
-      </article>
-{reels}""")
-    recent_html = "\n".join(recent)
+    order = [pid for _, _, ids in PL_GROUPS for pid in ids]
+    pls = "".join(f"""
+        <li><a href="https://tidal.com/playlist/{pid}" target="_blank" rel="noopener"><img src="{r}assets/playlists/{PLAYLISTS[pid][2]}.jpg" alt="" loading="lazy" width="200" height="200"><span>{esc(PLAYLISTS[pid][0])}</span><small>{PLAYLISTS[pid][1]} {t['tracks']}</small></a></li>""" for pid in order)
 
     out.append(f"""
 <main>
-<section id="inicio" class="hero hero-split">
+<section class="hero" id="inicio">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="kicker">{t['region']}</p>
+      <h1><img src="{r}assets/solg-logo-full.png" alt="DJ SolG" width="948" height="728"></h1>
+      <p class="lead">{t['hero']}</p>
+      <div class="actions">
+        <a class="btn" href="{wa(lang)}" target="_blank" rel="noopener">{t['hire']}</a>
+        <a class="link" href="#sets">{t['see_sets']}</a>
+      </div>
+    </div>
+    <div class="hero__media">
+      <video class="autoloop" src="{r}assets/eventos/sesteo-tocando-dia.mp4" poster="{r}assets/eventos/sesteo-tocando-dia.jpg" autoplay muted loop playsinline preload="auto" aria-label="{'DJ SolG tocando no Sesteo' if lang == 'pt' else 'DJ SolG playing at Sesteo'}"></video>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="agenda">
   <div class="wrap">
-    <div class="hero-text">
-      <p class="eyebrow">João Pedro Solagna · {t['region']}</p>
-      <h1><img src="{r}assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
-      <p class="hero-lead">{t['hero_lead']}</p>
-      {teaser}
-      <div class="btns">
-        <a class="btn btn-primary" href="#orcamento">{t['quote_btn']}</a>
-        <a class="btn btn-ghost" href="#sets">{ICON_PLAY}{t['watch']}</a>
-      </div>
-    </div>
-    <figure class="hero-photo"><video class="autoloop" src="{r}assets/eventos/sesteo-tocando-dia.mp4" poster="{r}assets/eventos/sesteo-tocando-dia.jpg" autoplay muted loop playsinline preload="auto" aria-label="{'DJ SolG tocando no Sesteo, com o vale ao fundo' if lang == 'pt' else 'DJ SolG playing at Sesteo with the valley behind'}"></video><figcaption>{last['name'][lang]} · {last['show'] if lang == 'pt' else last['show_en']}</figcaption></figure>
+    <h2>{t['agenda']}</h2>
+    {no_dates}
+    <ul class="rows">{upcoming}{past_rows}
+    </ul>
+    <p class="muted small">{t['also']}</p>
   </div>
 </section>
 
-<section id="eventos" class="alt">
-  <div class="wrap pad">
-    <h2 class="h2">{t['recent']}</h2>
-    <p class="lead">{t['recent_lead']}</p>
-    <div class="evs">
-{recent_html}
+<section class="sec" id="sets">
+  <div class="wrap">
+    <div class="sec__head"><h2>{t['sets']}</h2><a class="link" href="{YOUTUBE}" target="_blank" rel="noopener">{t['channel']}</a></div>
+    <div class="sets">{sets}
     </div>
   </div>
 </section>
 
-<section id="sets">
-  <div class="wrap pad">
-    <h2 class="h2">Sets</h2>
-    <p class="lead">{t['sets_lead']}</p>
-    <div class="videos">
-{chr(10).join(sets_html)}
+<section class="sec" id="fotos">
+  <div class="wrap">
+    <h2>{t['photos']}</h2>
+    <div class="photos">{gal}
     </div>
-    <div class="yt">
-      <div class="yt-left">
-        <div class="yt-icon">{ICON_YT}</div>
-        <div><h3>{t['yt_title']}</h3><p>youtube.com/@DJjSolG</p></div>
-      </div>
-      <a class="btn btn-primary" href="{YOUTUBE}" target="_blank" rel="noopener">{t['yt_open']}</a>
+    <div class="reels">{reels}
     </div>
   </div>
 </section>
 
-<section id="playlists" class="alt">
-  <div class="wrap pad">
-    <h2 class="h2">Playlists</h2>
-    <p class="lead">{t['pl_lead']}</p>
-{chr(10).join(groups)}
+<section class="sec" id="playlists">
+  <div class="wrap">
+    <h2>{t['playlists']}</h2>
+    <ul class="pls">{pls}
+    </ul>
   </div>
 </section>
 
-<section id="agenda">
-  <div class="wrap pad">
-    <h2 class="h2">{t['agenda']}</h2>
-    <div class="events">
-{events}
-      <p class="empty"{' style="display:block"' if not EVENTS else ''}>{t['empty']}</p>
-{past_rows}
-    </div>
-    <div class="played">
-      <h3>{t['played']}</h3>
-      <ul>
-{played}
-      </ul>
-    </div>
+<section class="sec" id="sobre">
+  <div class="wrap about">
+    <h2>{t['about']}</h2>
+    <p class="lead">{t['bio']}</p>
   </div>
 </section>
 
-<section id="sobre" class="alt">
-  <div class="wrap pad about">
+<section class="sec sec--contact" id="contato">
+  <div class="wrap contact">
     <div>
-      <h2 class="h2">{t['about']}</h2>
-      <p class="bio">{t['bio']}</p>
-    </div>
-    <div class="genres">
-{genres}
-    </div>
-  </div>
-</section>
-
-{quotes_section}
-<section id="galeria">
-  <div class="wrap pad">
-    <h2 class="h2">{t['gallery']}</h2>
-    <div class="gallery">
-{gal}
-    </div>
-    <h3 style="font-size:22px;margin-top:40px">{t['from_sets']}</h3>
-    <div class="thumbs">
-{thumbs}
-    </div>
-    <p style="margin-top:18px;color:var(--muted)">{t['more_photos']}</p>
-  </div>
-</section>
-
-<section id="orcamento" class="alt">
-  <div class="wrap pad">
-    <h2 class="h2">{t['quote']}</h2>
-    <p class="lead">{t['quote_lead']}</p>
-    <form id="quote-form" class="quote-form" novalidate>
-      <div class="field"><label for="f-nome">{f['nome']} *</label><input id="f-nome" name="nome" autocomplete="name" required></div>
-      <div class="field"><label for="f-data">{f['data']} *</label><input id="f-data" name="data" type="date" required></div>
-      <div class="field full"><label for="f-cidade">{f['cidade']} *</label><input id="f-cidade" name="cidade" placeholder="{esc(f['cidade_ph'])}" required></div>
-      <div class="field"><label for="f-tipo">{f['tipo']}</label><select id="f-tipo" name="tipo">{options(t['tipos'], t['choose'])}</select></div>
-      <div class="field"><label for="f-duracao">{f['duracao']}</label><select id="f-duracao" name="duracao">{options(t['duracoes'], t['choose'])}</select></div>
-      <div class="field"><label for="f-estilo">{f['estilo']}</label><select id="f-estilo" name="estilo">{options(t['estilos'], t['choose'])}</select></div>
-      <div class="field"><label for="f-som">{f['som']}</label><select id="f-som" name="som">{options(t['sons'], t['choose'])}</select></div>
-      <div class="field"><label for="f-convidados">{f['convidados']}</label><input id="f-convidados" name="convidados" inputmode="numeric" placeholder="{esc(f['conv_ph'])}"></div>
-      <div class="field full"><label for="f-detalhes">{f['detalhes']}</label><textarea id="f-detalhes" name="detalhes" placeholder="{esc(f['detalhes_ph'])}"></textarea></div>
-      <p class="form-error" role="alert"></p>
-      <div class="form-actions">
-        <button type="submit" class="btn btn-primary">{ICON_WA}{t['send_wa']}</button>
-        <button type="button" class="btn btn-ghost" data-send-email>{t['send_mail']}</button>
+      <h2>{t['contact']}</h2>
+      <p class="lead">{t['contact_lead']}</p>
+      <div class="actions">
+        <a class="btn" href="{wa(lang)}" target="_blank" rel="noopener">{t['hire']}</a>
       </div>
-      <p class="form-note">{t['form_note']}</p>
-    </form>
-  </div>
-</section>
-
-<section id="contato">
-  <div class="wrap pad">
-    <div class="contact">
-      <div>
-        <h2 class="h2">{t['booking']}</h2>
-        <p class="lead">{t['booking_lead']}</p>
-        <a class="mail" href="mailto:{EMAIL}">{EMAIL}</a>
-        <div class="btns" style="margin-top:22px">
-          <a class="btn btn-primary" href="{WHATS_LINK}" target="_blank" rel="noopener">{ICON_WA}WhatsApp {WHATS_SHOW}</a>
-          <a class="btn btn-ghost" href="epk.html">{t['epk_btn']}</a>
-        </div>
-      </div>
-{socials(lang)}
+      <p class="muted small">{t['gear_line']}</p>
     </div>
-    <div class="rider">
-      <div class="rider-box"><h3>{t['bring']}</h3><ul>{bring}</ul></div>
-      <div class="rider-box"><h3>{t['need']}</h3><ul>{need}</ul></div>
-    </div>
+    <dl class="contact__list">
+      <dt>WhatsApp</dt><dd><a href="{wa(lang)}" target="_blank" rel="noopener">{WHATS_SHOW}</a></dd>
+      <dt>E-mail</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd>
+      <dt>Instagram</dt><dd><a href="{INSTAGRAM}" target="_blank" rel="noopener">@joaosolagna</a></dd>
+      <dt>YouTube</dt><dd><a href="{YOUTUBE}" target="_blank" rel="noopener">@DJjSolG</a></dd>
+      <dt>{t['press']}</dt><dd><a href="epk.html">{'Abrir' if lang == 'pt' else 'Open'}</a></dd>
+    </dl>
   </div>
 </section>
 </main>
-
-<div class="fp" data-video="{PLAYER_VIDEO}">
-  <div class="fp-panel" role="region" aria-label="{t['listen_solg']}">
-    <div class="fp-head"><span>{t['now']} <b>{SETS[0]['title'][lang]}</b></span><button type="button" class="fp-close btn-ghost" style="background:none;border:0;color:var(--soft);cursor:pointer;font:inherit;min-height:32px">{t['close']} ✕</button></div>
-    <div class="fp-frame"></div>
-  </div>
-  <button type="button" class="fp-btn" aria-expanded="false">{ICON_PLAY}{t['listen_solg']}</button>
-</div>
 """)
-    out.append(footer(lang, r, home))
+    out.append(footer(lang, r, ""))
     return "".join(out)
 
 
+# ---------------------------------------------------------------- página de set
 def page_set(lang, s):
     t = T[lang]
-    depth = 1 if lang == "pt" else 2
-    r = rel(depth)
-    home = "../"
+    r = rel(1 if lang == "pt" else 2)
     other = ("../en/sets/" if lang == "pt" else "../../sets/") + s["slug"] + ".html"
-    title = f"{s['title'][lang]} — DJ SolG"
-    out = [head(lang, title, s["about"][lang], r), header(lang, r, home, other, False)]
-    tags = "".join(f"<span>{x}</span>" for x in s["tags"][lang])
-    cards = "\n".join(pl_card(lang, i, r) for i in s["playlists"])
-    cover_html = (f'<img class="set-cover" src="{r}{s["cover"]}" alt="{esc(s["title"][lang])}" loading="lazy" width="480" height="480">'
-                  if s.get("cover") else "")
-    photos_html = (f"""      <h2 class="h2">{t['set_photos']}</h2>
-      <div class="set-photos">
-        <a class="thumb" href="https://www.youtube.com/watch?v={s['video']}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{s['video']}/hqdefault.jpg" alt="{esc(s['title'][lang])}" loading="lazy" width="480" height="360"><span>YouTube ↗</span></a>
-        {cover_html}
-      </div>""" if s.get("cover") else f"""      <h2 class="h2">{t['about']}</h2>""")
-    pl_col = (f"""    <div>
-      <h2 class="h2">{t['set_pl']}</h2>
-      <p class="lead">{t['set_pl_lead']}</p>
-      <div class="pl-grid" style="grid-template-columns:1fr">
-{cards}
-      </div>
-    </div>""" if s["playlists"] else "")
-    others = "\n".join(f'      <a class="thumb" href="{o["slug"]}.html"><img src="https://i.ytimg.com/vi/{o["video"]}/hqdefault.jpg" alt="{esc(o["title"][lang])}" loading="lazy" width="480" height="360"><span>{o["title"][lang]}</span></a>'
-                       for o in SETS if o is not s)
-    tl_html = ""
-    if s.get("tracklist"):
-        n = 0
-        phases = []
-        for ph in s["tracklist"]:
-            items = []
-            for tr in ph["tracks"]:
-                n += 1
-                items.append(f'<li><span class="tl-n">{n:02d}</span>{tr}</li>')
-            rng = ph["range"][lang] if isinstance(ph["range"], dict) else ph["range"]
-            if ph["start"] is None:
-                time_el = f'<span class="tl-time tl-label">{rng}</span>'
-            else:
-                time_el = f'<button type="button" class="tl-time" data-start="{ph["start"]}" aria-label="{t["tl_play"]} {rng.split(" ")[0]}">{ICON_PLAY}{rng}</button>'
-            phases.append(f"""      <div class="tl-phase" style="--ph:{ph['color']}">
-        <div class="tl-head">
-          {time_el}
-          <div><h3>{ph['name'][lang]}</h3><p>{ph['mood'][lang]}</p></div>
-        </div>
-        <ol class="tl-list">{''.join(items)}</ol>
+    out = [head(lang, f"{s['title'][lang]} · DJ SolG", s["about"][lang], r), header(lang, r, "../", other)]
+    blocks = []
+    n = 0
+    for ph in s.get("tracklist", []):
+        items = []
+        for tr in ph["tracks"]:
+            n += 1
+            items.append(f"<li><span>{n:02d}</span>{tr}</li>")
+        rng = ph["range"][lang] if isinstance(ph["range"], dict) else ph["range"]
+        if lang == "en":
+            rng = rng.replace(" a ", " to ")
+        name = ph["name"][lang].replace(" · ", ": ")
+        if ph["start"] is None:
+            label = f'<span class="tl__time">{rng}</span>'
+        else:
+            label = f'<button type="button" class="tl__time tl__jump" data-start="{ph["start"]}" aria-label="{t["play_from"]} {rng.split(" ")[0]}">{rng}</button>'
+        blocks.append(f"""
+      <div class="tl__block">
+        <div class="tl__head"><h3>{name}</h3>{label}</div>
+        <ol>{''.join(items)}</ol>
       </div>""")
-        tl_html = f"""
-<section id="tracklist" class="alt">
-  <div class="wrap pad">
-    <h2 class="h2">{t['tracklist']}</h2>
-    <p class="lead">{s.get('tl_lead', {}).get(lang, t['tl_lead'])}</p>
-    <div class="tl">
-{chr(10).join(phases)}
-    </div>
-  </div>
-</section>
-"""
+    has_jump = any(ph["start"] is not None for ph in s.get("tracklist", []))
+    others = "".join(f'<li><a class="link" href="{o["slug"]}.html">{esc(o["title"][lang])}</a></li>' for o in SETS if o is not s)
+    event_link = (f'<a class="link" href="{s["event_url"]}" target="_blank" rel="noopener">{"Página do evento" if lang == "pt" else "Event page"}</a>'
+                  if s.get("event_url") else "")
     out.append(f"""
 <main>
-<section class="set-hero" style="border-top:0">
-  <div class="wrap">
-    <a class="back" href="{home}#sets">{t['back']}</a>
-    <p class="eyebrow">{s['eyebrow']}</p>
-    <h1 class="set-title">{s['title'][lang]}</h1>
-    <div class="set-meta">{tags}</div>
-    {('<p style="margin-top:18px"><a class="btn btn-ghost" href="' + s['event_url'] + '" target="_blank" rel="noopener" title="' + t['event_lead'] + '">' + t['event_page'] + '</a></p>') if s.get('event_url') else ''}
-    <div class="set-video" data-video="{s['video']}">{yt_iframe(s['video'], 'DJ SolG — ' + s['title'][lang])}</div>
+<section class="sec sec--first">
+  <div class="wrap narrow">
+    <a class="link back" href="../#sets">{t['back']}</a>
+    <h1 class="page-title">{esc(s['title'][lang])}</h1>
+    <p class="muted">{esc(s['meta'][lang])}</p>
+    <p class="lead">{esc(s['about'][lang])}</p>
+    <div class="set__video set__video--big" data-video="{s['video']}">{yt(s['video'], 'DJ SolG, ' + s['title'][lang])}</div>
+    <p class="actions"><a class="link" href="https://youtu.be/{s['video']}" target="_blank" rel="noopener">YouTube</a>{event_link}</p>
   </div>
 </section>
-{tl_html}
-<section>
-  <div class="wrap pad set-cols">
-    <div>
-{photos_html}
-      <p class="bio" style="{'margin-top:24px;' if s.get('cover') else ''}color:var(--soft)">{s['about'][lang]}</p>
+<section class="sec">
+  <div class="wrap narrow">
+    <h2>{t['tracklist']}</h2>
+    {'<p class="muted">' + t['set_tl_lead'] + '</p>' if has_jump else ''}
+    <div class="tl">{''.join(blocks)}
     </div>
-{pl_col}
   </div>
 </section>
-
-<section class="alt">
-  <div class="wrap pad">
-    <h2 class="h2">{t['set_cta']}</h2>
-    <div class="btns" style="margin-top:16px">
-      <a class="btn btn-primary" href="{home}#orcamento">{t['set_cta_btn']}</a>
-      <a class="btn btn-ghost" href="{WHATS_LINK}" target="_blank" rel="noopener">WhatsApp {WHATS_SHOW}</a>
-    </div>
-    <h3 style="font-size:22px;margin-top:48px">{t['other_sets']}</h3>
-    <div class="thumbs">
-{others}
-    </div>
+<section class="sec">
+  <div class="wrap narrow">
+    <h2>{t['other_sets']}</h2>
+    <ul class="plain">{others}</ul>
+    <div class="actions"><a class="btn" href="{wa(lang)}" target="_blank" rel="noopener">{t['hire']}</a></div>
   </div>
 </section>
 </main>
 """)
-    out.append(footer(lang, r, home))
+    out.append(footer(lang, r, "../"))
     return "".join(out)
 
 
+# ---------------------------------------------------------------- press kit
 def page_epk(lang):
     t = T[lang]
     r = rel(0 if lang == "pt" else 1)
-    home = ""
     other = "en/epk.html" if lang == "pt" else "../epk.html"
-    out = [head(lang, t["epk_title"], t["epk_intro"], r), header(lang, r, "./", other, False)]
-    styles = ", ".join(g for g, _ in GENRES)
-    sets = "".join(f'<li><b>{s["title"][lang]}</b> ({s["meta"][lang]}) — <a href="https://youtu.be/{s["video"]}">youtu.be/{s["video"]}</a></li>' for s in SETS)
-    played = "".join(f"<li>{p}</li>" for p in PLAYED[lang])
-    gear = "".join(f"<li>{g}</li>" for g in GEAR[lang])
-    rider = "".join(f"<li>{g}</li>" for g in RIDER[lang])
-    quotes = "".join(f"<li>“{q}” — <b>{w}</b> ({rr[lang]})</li>" for q, w, rr in TESTIMONIALS)
+    out = [head(lang, t["epk_title"], t["desc"], r), header(lang, r, "./", other)]
+    sets = "".join(f'<li>{esc(s["title"][lang])}, {esc(s["meta"][lang])}. <a href="https://youtu.be/{s["video"]}">youtu.be/{s["video"]}</a></li>' for s in SETS)
+    played = "".join(f"<li>{esc(p)}</li>" for p in PLAYED[lang])
+    gear = "".join(f"<li>{esc(g)}</li>" for g in GEAR[lang])
+    rider = "".join(f"<li>{esc(g)}</li>" for g in RIDER[lang])
     out.append(f"""
-<main class="wrap">
-  <div class="epk-top">
-    <img class="logo-print" src="{r}assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728">
+<main class="wrap narrow epk">
+  <div class="epk__top">
+    <img class="epk__logo" src="{r}assets/solg-logo-full.png" alt="DJ SolG" width="948" height="728">
     <div>
-      <p class="eyebrow">Press kit · EPK</p>
-      <h1 style="font-size:clamp(40px,6vw,64px);margin:8px 0 10px">DJ SolG</h1>
-      <p class="lead">{t['epk_intro']}</p>
-      <div class="btns no-print" style="margin-top:20px">
-        <button type="button" class="btn btn-primary print-btn" data-print>{t['epk_save']}</button>
-        <a class="btn btn-ghost" href="{home or './'}">{t['epk_site']}</a>
-      </div>
-      <div class="facts">
-        <div class="fact"><small>{t['fact_name']}</small><b>João Pedro Solagna</b></div>
-        <div class="fact"><small>{t['fact_styles']}</small><b>Tech House · Afro House · Funk</b></div>
-        <div class="fact"><small>{t['fact_set']}</small><b>{t['fact_set_v']}</b></div>
-        <div class="fact"><small>{t['fact_contact']}</small><b>{WHATS_SHOW}</b></div>
-      </div>
+      <h1 class="page-title">DJ SolG</h1>
+      <p class="muted">João Pedro Solagna</p>
+      <p class="no-print actions"><button type="button" class="btn" data-print>{t['epk_save']}</button></p>
     </div>
   </div>
-
-  <div class="epk-photos">
-    <img src="{r}assets/eventos/sesteo-por-do-sol.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
-    <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][3][1][lang])}" loading="lazy">
-    <img src="{r}assets/eventos/sesteo-pista-noite.jpg" alt="{esc(PAST_EVENTS[0]['photos'][2][1][lang])}" loading="lazy">
+  <div class="epk__photos">
+    <img src="{r}assets/eventos/sesteo-por-do-sol.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}">
+    <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][3][1][lang])}">
+    <img src="{r}assets/eventos/yuji-lago.jpg" alt="{esc(PAST_EVENTS[1]['photos'][0][1][lang])}">
   </div>
-  <section class="epk-sec"><h2>{t['epk_bio']}</h2><p class="bio" style="color:var(--soft)">{t['bio']}</p>
-    <p style="margin-top:12px;color:var(--muted)">{styles}</p></section>
-  <section class="epk-sec"><h2>{t['epk_sets']}</h2><ul class="epk-list">{sets}</ul>
-    <p style="margin-top:10px">YouTube: <a href="{YOUTUBE}">youtube.com/@DJjSolG</a></p></section>
-  <section class="epk-sec"><h2>{t['played']}</h2><ul class="epk-list">{played}</ul></section>
-{('  <section class="epk-sec"><h2>' + t['said'] + '</h2><ul class="epk-list">' + quotes + '</ul></section>' + chr(10)) if TESTIMONIALS else ''}  <section class="epk-sec"><h2>{t['epk_gear']}</h2><ul class="epk-list">{gear}</ul>
-    <p style="margin-top:10px;color:var(--muted)">{t['epk_nogear']}</p></section>
-  <section class="epk-sec"><h2>{t['epk_rider']}</h2><ul class="epk-list">{rider}</ul></section>
-  <section class="epk-sec"><h2>{t['epk_contact']}</h2>
-    <ul class="epk-list">
-      <li>WhatsApp: <a href="{WHATS_LINK}">{WHATS_SHOW}</a></li>
-      <li>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a></li>
-      <li>Instagram: <a href="{INSTAGRAM}">@joaosolagna</a></li>
-      <li>Site: <a href="https://jaozao1337.github.io/djsolg/">jaozao1337.github.io/djsolg</a></li>
-    </ul></section>
+  <dl class="facts">
+    <dt>{t['epk_styles']}</dt><dd>{t['epk_styles_v']}</dd>
+    <dt>{t['epk_format']}</dt><dd>{t['epk_format_v']}</dd>
+    <dt>{t['epk_region']}</dt><dd>{t['region']}</dd>
+    <dt>WhatsApp</dt><dd>{WHATS_SHOW}</dd>
+    <dt>E-mail</dt><dd>{EMAIL}</dd>
+  </dl>
+  <section class="epk__sec"><h2>{t['about']}</h2><p>{t['bio']}</p></section>
+  <section class="epk__sec"><h2>{t['epk_played']}</h2><ul>{played}</ul></section>
+  <section class="epk__sec"><h2>{t['epk_videos']}</h2><ul>{sets}</ul></section>
+  <section class="epk__sec"><h2>{t['epk_gear']}</h2><ul>{gear}</ul><p class="muted">{t['epk_nosound']}</p></section>
+  <section class="epk__sec"><h2>{t['epk_rider']}</h2><ul>{rider}</ul></section>
+  <section class="epk__sec"><h2>{t['contact']}</h2><ul>
+    <li>WhatsApp: <a href="{WHATS_LINK}">{WHATS_SHOW}</a></li>
+    <li>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a></li>
+    <li>Instagram: <a href="{INSTAGRAM}">@joaosolagna</a></li>
+    <li>Site: <a href="https://jaozao1337.github.io/djsolg/">jaozao1337.github.io/djsolg</a></li>
+  </ul></section>
 </main>
 """)
-    out.append(footer(lang, r, "./" if lang == "pt" else "./"))
+    out.append(footer(lang, r, "./"))
     return "".join(out)
 
 
@@ -828,7 +604,7 @@ def write(path, content):
 
 if __name__ == "__main__":
     for lang in ("pt", "en"):
-        d = lang_dir(lang)
+        d = "" if lang == "pt" else "en/"
         write(d + "index.html", page_index(lang))
         write(d + "epk.html", page_epk(lang))
         for s in SETS:
