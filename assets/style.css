@@ -310,3 +310,10 @@ body:has(.fp) footer .wrap{padding-bottom:96px}
 
 .ev-media-2{grid-template-columns:1fr 1fr}
 @media (max-width:700px){ .ev-media-2 video{grid-column:auto;grid-row:span 2;aspect-ratio:auto;height:100%} }
+
+/* agenda: eventos encerrados */
+.event-past .date{color:var(--muted)}
+.event-past .name{color:var(--soft)}
+.ended{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.event-past .more{font-size:15px;font-weight:600}
+.empty{padding:20px 0 8px}

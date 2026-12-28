@@ -192,7 +192,7 @@ T = {
         "set_page": "Ver a página do set →", "event_page": "Página do evento ↗", "event_lead": "A página de divulgação que foi feita para o evento.", "yt_title": "DJ SolG no YouTube", "yt_open": "Abrir o canal",
         "pl_lead": "As seleções do SolG no Tidal. Clique em \"Ouvir aqui\" para abrir o player; quem não assina o Tidal ouve trechos de 30 segundos.",
         "tracks": "faixas", "listen": "Ouvir aqui", "open_tidal": "Abrir no Tidal ↗",
-        "agenda": "Próximas datas", "empty": "Novas datas em breve. Siga o <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> para saber primeiro." % INSTAGRAM,
+        "agenda": "Agenda", "ended": "Encerrado", "region": "Santa Catarina, Brasil", "see_event": "Ver evento", "empty": "Novas datas em breve. Siga o <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> para saber primeiro." % INSTAGRAM,
         "played": "Onde já toquei", "about": "Sobre",
         "bio": "Sou João Pedro Solagna, o DJ SolG. Sou eclético nas músicas e, neste momento, estou mergulhando no que é a música eletrônica — e levando essa descoberta para cada set.",
         "said": "Quem já ouviu", "gallery": "Galeria", "from_sets": "Dos sets no YouTube",
@@ -243,7 +243,7 @@ T = {
         "set_page": "Open the set page →", "event_page": "Event page ↗", "event_lead": "The promo page made for the event (in Portuguese).", "yt_title": "DJ SolG on YouTube", "yt_open": "Open the channel",
         "pl_lead": "SolG's selections on TIDAL. Click \"Listen here\" to open the player; non-subscribers hear 30-second previews.",
         "tracks": "tracks", "listen": "Listen here", "open_tidal": "Open in TIDAL ↗",
-        "agenda": "Upcoming shows", "empty": "New dates coming soon. Follow <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> to hear first." % INSTAGRAM,
+        "agenda": "Shows", "ended": "Past", "region": "Santa Catarina, Brazil", "see_event": "See event", "empty": "New dates coming soon. Follow <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a> to hear first." % INSTAGRAM,
         "played": "Where I've played", "about": "About",
         "bio": "I'm João Pedro Solagna, aka DJ SolG. My taste in music is eclectic, and right now I'm diving deep into electronic music — and bringing that discovery into every set.",
         "said": "What people say", "gallery": "Gallery", "from_sets": "From the YouTube sets",
@@ -440,6 +440,13 @@ def page_index(lang):
         <div><p class="name">{e['name']}</p><p class="place">{e['place']}</p></div>
       </div>""" for e in EVENTS)
     played = "\n".join(f"        <li>{p}</li>" for p in PLAYED[lang])
+    past_list = [(pe["show"] if lang == "pt" else pe["show_en"], pe["name"][lang], pe["place"], "#eventos") for pe in PAST_EVENTS]
+    past_list.append(("06/09" if lang == "pt" else "Sep 6", SETS[0]["title"][lang], "Monumento Sino da Paz · Frei Rogério, SC", "sets/" + SETS[0]["slug"] + ".html"))
+    past_rows = "\n".join(f"""      <div class="event event-past">
+        <p class="date">{d}</p>
+        <div><p class="name">{n}</p><p class="place">{pl}</p></div>
+        <span class="ended">{t['ended']}</span><a class="more" href="{href}">{t['see_event']} →</a>
+      </div>""" for d, n, pl, href in past_list)
     genres = "\n".join(f'      <div class="genre"><b>{g}</b><span>{d[lang]}</span></div>' for g, d in GENRES)
     quotes_section = (f"""<section id="depoimentos">
   <div class="wrap pad">
@@ -502,7 +509,7 @@ def page_index(lang):
 <section id="inicio" class="hero hero-split">
   <div class="wrap">
     <div class="hero-text">
-      <p class="eyebrow">João Pedro Solagna</p>
+      <p class="eyebrow">João Pedro Solagna · {t['region']}</p>
       <h1><img src="{r}assets/solg-logo-full.png" alt="DJ SolG — Tech &amp; Afro House" width="948" height="728"></h1>
       <p class="hero-lead">{t['hero_lead']}</p>
       {teaser}
@@ -555,7 +562,8 @@ def page_index(lang):
     <h2 class="h2">{t['agenda']}</h2>
     <div class="events">
 {events}
-      <p class="empty">{t['empty']}</p>
+      <p class="empty"{' style="display:block"' if not EVENTS else ''}>{t['empty']}</p>
+{past_rows}
     </div>
     <div class="played">
       <h3>{t['played']}</h3>
