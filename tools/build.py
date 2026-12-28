@@ -28,9 +28,9 @@ PAST_EVENTS = [  # eventos já realizados, do mais recente para o mais antigo
         "name": {"pt": "Sunset no Sesteo", "en": "Sunset at Sesteo"},
         "place": "Sesteo Restaurante · Iomerê, SC",
         "maps": "https://www.google.com/maps/place/Sesteo+Restaurante/@-26.9820073,-51.2896202,866m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94e155004e369a1f:0x514e12ca4bb0ac15!8m2!3d-26.9820073!4d-51.2870453!16s%2Fg%2F11yzg5p0cq",
-        "video": "assets/eventos/sesteo-pista",
-        "photos": [("assets/eventos/sesteo-ceu.jpg", {"pt": "Céu do pôr do sol sobre o Sesteo, com o varal de luzes", "en": "Sunset sky over Sesteo with string lights"}),
-                   ("assets/eventos/sesteo-cabine-dia.jpg", {"pt": "Cabine do DJ no Sesteo com o vale ao fundo", "en": "The DJ booth at Sesteo with the valley behind"}),
+        "video": "",
+        "photos": [("assets/eventos/sesteo-por-do-sol.jpg", {"pt": "Pôr do sol rosa sobre o Sesteo, com o letreiro aceso", "en": "Pink sunset over Sesteo with its sign lit"}),
+                   ("assets/eventos/sesteo-noite.jpg", {"pt": "O Sesteo iluminado à noite", "en": "Sesteo lit up at night"}),
                    ("assets/eventos/sesteo-pista-noite.jpg", {"pt": "Pista do Sesteo à noite, sob as luzes", "en": "The Sesteo dance floor at night under the lights"}),
                    ("assets/eventos/sesteo-cabine.jpg", {"pt": "DJ SolG na cabine do Sesteo à noite", "en": "DJ SolG in the booth at Sesteo at night"})],
         "reels": [("assets/eventos/sesteo-reel-dia", {"pt": "De dia, com o vale atrás", "en": "Daytime, valley behind"}),
@@ -200,7 +200,6 @@ T = {
         "said": "Quem já ouviu", "gallery": "Galeria", "from_sets": "Dos sets no YouTube",
         "more_photos": "Mais fotos no Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
         "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset no Sesteo · Iomerê, SC", "Pôr do sol rosa sobre o Sesteo, com o letreiro aceso"),
-                ("assets/eventos/sesteo-cabine-dia.jpg", "Sunset no Sesteo · Iomerê, SC", "Cabine do DJ com o vale verde ao fundo"),
                 ("assets/eventos/sesteo-cabine.jpg", "Sunset no Sesteo · Iomerê, SC", "DJ SolG na cabine do Sesteo, sob um varal de luzes"),
                 ("assets/eventos/sesteo-noite.jpg", "Sunset no Sesteo · Iomerê, SC", "O Sesteo iluminado à noite"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset no Sesteo · Iomerê, SC", "Mesa de som iluminada com a pista ao fundo"),
@@ -252,7 +251,6 @@ T = {
         "said": "What people say", "gallery": "Gallery", "from_sets": "From the YouTube sets",
         "more_photos": "More photos on Instagram <a href=\"%s\" target=\"_blank\" rel=\"noopener\">@joaosolagna</a>." % INSTAGRAM,
         "gal": [("assets/eventos/sesteo-por-do-sol.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Pink sunset over Sesteo with its sign lit"),
-                ("assets/eventos/sesteo-cabine-dia.jpg", "Sunset at Sesteo · Iomerê, Brazil", "The DJ booth with the green valley behind"),
                 ("assets/eventos/sesteo-cabine.jpg", "Sunset at Sesteo · Iomerê, Brazil", "DJ SolG in the booth at Sesteo under string lights"),
                 ("assets/eventos/sesteo-noite.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Sesteo lit up at night"),
                 ("assets/eventos/sesteo-mesa.jpg", "Sunset at Sesteo · Iomerê, Brazil", "Lit-up mixer with the dance floor behind"),
@@ -471,7 +469,8 @@ def page_index(lang):
                 parts.append(f'<video class="ev-video autoloop" src="{r}{pe["video"]}.mp4" poster="{r}{pe["video"]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{esc(pe["name"][lang])}"></video>')
             for src, alt in pe["photos"]:
                 parts.append(f'<img src="{r}{src}" alt="{esc(alt[lang])}" loading="lazy">')
-            media = f'<div class="ev-media{" ev-media-2" if len(pe["photos"]) == 2 else ""}">{"".join(parts)}</div>'
+            cls = " ev-media-2" if (len(pe["photos"]) == 2 or not pe["video"]) else ""
+            media = f'<div class="ev-media{cls}">{"".join(parts)}</div>'
         badge = f'<span class="ev-badge">{t["private"]}</span>' if not pe["maps"] else ""
         reels = ""
         if pe.get("reels"):
@@ -787,9 +786,9 @@ def page_epk(lang):
   </div>
 
   <div class="epk-photos">
-    <img src="{r}assets/eventos/sesteo-cabine-dia.jpg" alt="{esc(PAST_EVENTS[0]['photos'][1][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-por-do-sol.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
     <img src="{r}assets/eventos/sesteo-cabine.jpg" alt="{esc(PAST_EVENTS[0]['photos'][3][1][lang])}" loading="lazy">
-    <img src="{r}assets/eventos/sesteo-ceu.jpg" alt="{esc(PAST_EVENTS[0]['photos'][0][1][lang])}" loading="lazy">
+    <img src="{r}assets/eventos/sesteo-pista-noite.jpg" alt="{esc(PAST_EVENTS[0]['photos'][2][1][lang])}" loading="lazy">
   </div>
   <section class="epk-sec"><h2>{t['epk_bio']}</h2><p class="bio" style="color:var(--soft)">{t['bio']}</p>
     <p style="margin-top:12px;color:var(--muted)">{styles}</p></section>
